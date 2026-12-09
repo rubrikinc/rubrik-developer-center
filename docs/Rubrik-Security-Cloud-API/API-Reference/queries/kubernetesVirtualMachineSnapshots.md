@@ -47,8 +47,12 @@ Get a list of snapshots of a Kubernetes virtual machine Supported in v9.3+ Retri
           "total": 0,
           "data": [
             {
+              "isVmArchived": true,
+              "k8SClusterUuid": "example-string",
               "metadata": "example-string",
-              "name": "example-string"
+              "name": "example-string",
+              "vmId": "example-string",
+              "vmNamespaceName": "example-string"
             }
           ]
         }

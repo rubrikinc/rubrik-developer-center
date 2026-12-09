@@ -6,9 +6,11 @@ Crowdstrike alert violation details.
 
 | Field | Type | Description |
 |-------|------|-------------|
+| actorDomainFid | String! | Rubrik's identifier for the domain or tenant the actor identity belonged to when the alert was ingested. |
 | actorEndpointHost | String! | Actor endpoint information. |
 | actorEndpointIp | String! | Actor endpoint IP. |
 | actorIdentityId | String! | Actor identity ID (principal ID). |
+| actorIdpType | [IdpType](../enums/IdpType.md)! | Identity provider of the actor identity when the alert was ingested. |
 | crowdstrikeDetectionId | String! | CrowdStrike detection ID. |
 | detectionDescription | String! | Detection description. |
 | detectionName | String! | Detection name from CrowdStrike. |

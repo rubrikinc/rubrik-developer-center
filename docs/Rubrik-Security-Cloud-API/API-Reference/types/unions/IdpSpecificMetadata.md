@@ -6,3 +6,4 @@ Represents IDP-specific metadata.
 
 - [OnPremAdPrincipalMetadata](../objects/OnPremAdPrincipalMetadata.md)
 - [EntraIDPrincipalMetadata](../objects/EntraIDPrincipalMetadata.md)
+- [OktaPrincipalMetadata](../objects/OktaPrincipalMetadata.md)

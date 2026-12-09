@@ -47,6 +47,7 @@ A snapshot of a workload managed by a Rubrik cluster.
 | isThreatDetected | Boolean | Specifies whether a threat has been detected for this snapshot. This is true if the snapshot has any hash IOC match or YARA IOC match in the threat monitoring results. |
 | isUnindexable | Boolean! | Whether the snapshot is unindexable. |
 | k8sAppMetadata | [K8sResourceSnapshotMetadata](K8sResourceSnapshotMetadata.md) | K8S specific metadata for the snapshot. |
+| k8sPostgresDbClusterAppMetadata | [K8sPostgresDbClusterAppMetadata](K8sPostgresDbClusterAppMetadata.md) | K8s PostgreSQL DB cluster-specific metadata carrying the snapshot statistics and backup type. Null if the snapshot is not of a K8s PostgreSQL DB cluster. |
 | k8sResourceSummary | [K8sSnapshotResourceSummary](K8sSnapshotResourceSummary.md) | Compact summary of the Kubernetes resources captured in the snapshot: namespaces and per-(apiGroup, resourceType) object counts. Use the k8sSnapshotResourceObjects connection for per-object listings. |
 | latestUserNote | [LatestUserNote](LatestUserNote.md) | Latest user note information. |
 | legalHoldInfo | [LegalHoldInfo](LegalHoldInfo.md) | Legal hold info, if set. |
@@ -116,4 +117,4 @@ A snapshot of a workload managed by a Rubrik cluster.
 - [ExchangeDatabase.newestIndexedSnapshot](ExchangeDatabase.md)
 - [ExchangeDatabase.newestReplicatedSnapshot](ExchangeDatabase.md)
 - [ExchangeDatabase.newestSnapshot](ExchangeDatabase.md)
-- *…and 195 more*
+- *…and 200 more*

@@ -45,4 +45,4 @@ Latest user note information.
 - [FilesetTemplate.latestUserNote](FilesetTemplate.md)
 - FilesetTemplateDescendantType.latestUserNote
 - FilesetTemplatePhysicalChildType.latestUserNote
-- *…and 279 more*
+- *…and 282 more*

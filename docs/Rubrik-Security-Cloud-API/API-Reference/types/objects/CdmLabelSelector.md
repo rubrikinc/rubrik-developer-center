@@ -1,6 +1,6 @@
 # CdmLabelSelector
 
-Supported in v9.6+ A Kubernetes-style label selector for entry-point workload filtering.
+Supported in v9.6+ v9.6: A Kubernetes-style label selector for entry-point workload filtering. v9.7: A Kubernetes-style label selector, evaluated against namespace labels.
 
 ## Fields
 

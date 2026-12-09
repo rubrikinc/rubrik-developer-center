@@ -22,6 +22,7 @@ Add a Kubernetes protection set Supported in v9.1+ Adds a Kubernetes protection 
         definition
         hookConfigs
         id
+        isArchived
         kubernetesClusterUuid
         kubernetesNamespace
         name
@@ -58,9 +59,9 @@ Add a Kubernetes protection set Supported in v9.1+ Adds a Kubernetes protection 
             "example-string"
           ],
           "id": "example-string",
+          "isArchived": true,
           "kubernetesClusterUuid": "example-string",
           "kubernetesNamespace": "example-string",
-          "name": "example-string",
           "customResourceDependencies": [
             {
               "group": "example-string",

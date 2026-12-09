@@ -6,7 +6,7 @@
 
 | Argument | Type | Description |
 |----------|------|-------------|
-| rootEnum *(required)* | [InventorySubHierarchyRootEnum](../types/enums/InventorySubHierarchyRootEnum.md)! |  |
+| rootEnum *(required)* | [InventorySubHierarchyRootEnum](../types/enums/InventorySubHierarchyRootEnum.md)! | The workload whose inventory hierarchy root to return. |
 
 ## Returns
 

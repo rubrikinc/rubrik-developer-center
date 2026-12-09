@@ -22,11 +22,16 @@ Okta tenant managed by Rubrik.
 | id | [UUID](../scalars/UUID.md)! | ID of the hierarchy object. |
 | isRelic | Boolean! | Specifies whether the Okta tenant is a relic. |
 | latestApplicationCount | [Long](../scalars/Long.md) | Latest count of applications in the Okta tenant. |
+| latestApplicationSchemaCount | [Long](../scalars/Long.md) | Latest count of application and identity provider schemas in the Okta tenant. |
 | latestAuthServerCount | [Long](../scalars/Long.md) | Latest count of authorization servers in the Okta tenant. |
 | latestAuthenticatorCount | [Long](../scalars/Long.md) | Latest count of authenticators in the Okta tenant. |
+| latestBehaviorDetectionRuleCount | [Long](../scalars/Long.md) | Latest count of behavior detection rules in the Okta tenant. |
+| latestDeviceAssurancePolicyCount | [Long](../scalars/Long.md) | Latest count of device assurance policies in the Okta tenant. |
 | latestEventHookCount | [Long](../scalars/Long.md) | Latest count of event hooks in the Okta tenant. |
+| latestGeneralSecuritySettingTypes | [[OktaGeneralSecuritySettingType](../enums/OktaGeneralSecuritySettingType.md)!]! | General security setting types captured in the latest snapshot of the Okta tenant, at most one of each. Empty when the snapshot holds none. |
 | latestGroupCount | [Long](../scalars/Long.md) | Latest count of groups in the Okta tenant. |
 | latestGroupRuleCount | [Long](../scalars/Long.md) | Latest count of group rules in the Okta tenant. |
+| latestGroupSchemaCount | [Long](../scalars/Long.md) | Latest count of group schemas in the Okta tenant, at most one. |
 | latestIdentityProviderCount | [Long](../scalars/Long.md) | Latest count of identity providers in the Okta tenant. |
 | latestInlineHookCount | [Long](../scalars/Long.md) | Latest count of inline hooks in the Okta tenant. |
 | latestNetworkZoneCount | [Long](../scalars/Long.md) | Latest count of network zones in the Okta tenant. |
@@ -34,6 +39,7 @@ Okta tenant managed by Rubrik.
 | latestPolicyRuleCount | [Long](../scalars/Long.md) | Latest count of policy rules in the Okta tenant. |
 | latestUniversalDirectorySchemaCount | [Long](../scalars/Long.md) | Latest count of universal directory schemas in the Okta tenant. |
 | latestUserCount | [Long](../scalars/Long.md) | Latest count of users in the Okta tenant. |
+| latestUserSchemaCount | [Long](../scalars/Long.md) | Latest count of user schemas in the Okta tenant, one per user type. |
 | legallyHeldSnapshotCount | Int | Number of snapshots on legal hold for this object. |
 | logicalPath | [[PathNode](PathNode.md)!]! | Sequential list of the logical ancestors of this object. |
 | name | String! | Name of the hierarchy object. |
@@ -79,17 +85,17 @@ Okta tenant managed by Rubrik.
 | snapshotConnection | sortBy | [PolarisSnapshotSortByEnum](../enums/PolarisSnapshotSortByEnum.md) | Sort Rubrik Security Cloud snapshots by field. |
 | snapshotConnection | sortOrder | [SortOrder](../enums/SortOrder.md) | Sorts the order of results. |
 | snapshotGroupByConnection | first | Int | Returns the first n elements from the list. |
-| snapshotGroupByConnection | after | String | Returns the elements in the list that occur after the specified cursor. |
+| snapshotGroupByConnection | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
 | snapshotGroupByConnection | last | Int | Returns the last n elements from the list. |
-| snapshotGroupByConnection | before | String | Returns the elements in the list that occur before the specified cursor. |
+| snapshotGroupByConnection | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | snapshotGroupByConnection | timezoneOffset | Float | Offset based on the customer timezone. |
 | snapshotGroupByConnection | filter | [PolarisSnapshotFilterInput](../inputs/PolarisSnapshotFilterInput.md) | Filter the Rubrik Security Cloud snapshot connection. |
 | snapshotGroupByConnection | groupBy *(required)* | [PolarisSnapshotGroupByEnum](../enums/PolarisSnapshotGroupByEnum.md)! | Group Rubrik Security Cloud snapshots by field. |
 | snapshotGroupByConnection | timezone | [Timezone](../scalars/Timezone.md) | Time zone identifier string. For example, 'America/Los_Angeles' is used for the U.S. Pacific Time zone. |
 | snapshotGroupByNewConnection | first | Int | Returns the first n elements from the list. |
-| snapshotGroupByNewConnection | after | String | Returns the elements in the list that occur after the specified cursor. |
+| snapshotGroupByNewConnection | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
 | snapshotGroupByNewConnection | last | Int | Returns the last n elements from the list. |
-| snapshotGroupByNewConnection | before | String | Returns the elements in the list that occur before the specified cursor. |
+| snapshotGroupByNewConnection | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | snapshotGroupByNewConnection | timezoneOffset | Float | Offset based on the customer timezone. |
 | snapshotGroupByNewConnection | snapshotFilter *(required)* | [[PolarisSnapshotFilterNewInput](../inputs/PolarisSnapshotFilterNewInput.md)!]! | Filter the Rubrik Security Cloud snapshot connection. |
 | snapshotGroupByNewConnection | snapshotGroupBy *(required)* | [SnapshotGroupByTime](../enums/SnapshotGroupByTime.md)! | Group Rubrik Security Cloud snapshots by field. |

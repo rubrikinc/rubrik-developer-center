@@ -41,9 +41,9 @@ Detailed view of a data classification policy.
 | assignmentResources | sortOrder | [SortOrder](../enums/SortOrder.md) | Sorts the order of results. |
 | assignmentResources | directResourceAssignmentSortBy | [DirectResourceAssignmentSortBy](../enums/DirectResourceAssignmentSortBy.md) | Sort by policy resource assignment type. |
 | hierarchyObjectConnection | first | Int | Returns the first n elements from the list. |
-| hierarchyObjectConnection | after | String | Returns the elements in the list that occur after the specified cursor. |
+| hierarchyObjectConnection | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
 | hierarchyObjectConnection | last | Int | Returns the last n elements from the list. |
-| hierarchyObjectConnection | before | String | Returns the elements in the list that occur before the specified cursor. |
+| hierarchyObjectConnection | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | hierarchyObjectConnection | sortOrder | [SortOrder](../enums/SortOrder.md) | Sorts the order of results. |
 
 ## Used By

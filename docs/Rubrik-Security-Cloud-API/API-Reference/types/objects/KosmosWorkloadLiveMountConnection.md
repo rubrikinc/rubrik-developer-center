@@ -22,6 +22,7 @@ Paginated list of KosmosWorkloadLiveMount objects. Each page of the results incl
 
 - [InformixInstance.liveMounts](InformixInstance.md)
 - [IrisdbInstance.liveMounts](IrisdbInstance.md)
+- [K8sPostgresDbCluster.liveMounts](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.liveMounts
 - [MariadbInstance.liveMounts](MariadbInstance.md)
 - [MysqldbInstance.liveMounts](MysqldbInstance.md)

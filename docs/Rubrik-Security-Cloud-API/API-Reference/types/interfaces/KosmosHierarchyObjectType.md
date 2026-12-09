@@ -54,6 +54,8 @@ An object in the Kosmos hierarchy framework.
 - [InformixInstance](../objects/InformixInstance.md)
 - [IrisdbDatabase](../objects/IrisdbDatabase.md)
 - [IrisdbInstance](../objects/IrisdbInstance.md)
+- [K8sPostgresDatabase](../objects/K8sPostgresDatabase.md)
+- [K8sPostgresDbCluster](../objects/K8sPostgresDbCluster.md)
 - [MariadbDatabase](../objects/MariadbDatabase.md)
 - [MariadbInstance](../objects/MariadbInstance.md)
 - [MysqldbDatabase](../objects/MysqldbDatabase.md)

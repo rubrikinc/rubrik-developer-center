@@ -25,6 +25,7 @@ Paginated list of MissedSnapshotCommon objects. Each page of the results include
 - [HypervisorVirtualMachineV1.missedSnapshotConnection](HypervisorVirtualMachineV1.md)
 - [InformixInstance.missedSnapshotConnection](InformixInstance.md)
 - [IrisdbInstance.missedSnapshotConnection](IrisdbInstance.md)
+- [K8sPostgresDbCluster.missedSnapshotConnection](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.missedSnapshotConnection
 - [KubernetesProtectionSet.missedSnapshotConnection](KubernetesProtectionSet.md)
 - [KubernetesVirtualMachine.missedSnapshotConnection](KubernetesVirtualMachine.md)
@@ -44,5 +45,4 @@ Paginated list of MissedSnapshotCommon objects. Each page of the results include
 - [OracleDataGuardGroup.missedSnapshotConnection](OracleDataGuardGroup.md)
 - [OracleDatabase.missedSnapshotConnection](OracleDatabase.md)
 - [PingFederateClusterV1.missedSnapshotConnection](PingFederateClusterV1.md)
-- [PostgreSQLDbCluster.missedSnapshotConnection](PostgreSQLDbCluster.md)
-- *…and 12 more*
+- *…and 13 more*

@@ -21,6 +21,7 @@ Taskchain info reply.
 
 **Referenced by**
 
+- [ActiveDirectorySnapshotComparisonJob.taskChainInfo](ActiveDirectorySnapshotComparisonJob.md)
 - [AdForestRestorePromoteHostChildJobStatus.adHocTaskchainInfo](AdForestRestorePromoteHostChildJobStatus.md)
 - [AdForestRestorePromoteHostChildJobStatus.taskchainInfo](AdForestRestorePromoteHostChildJobStatus.md)
 - [ForestRestoreJobStatus.adHocTaskchainInfo](ForestRestoreJobStatus.md)

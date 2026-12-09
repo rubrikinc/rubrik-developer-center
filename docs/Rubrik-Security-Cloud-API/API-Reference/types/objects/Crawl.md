@@ -32,6 +32,10 @@ A single on-demand classification scan (crawl) over a set of workloads, includin
 | Field | Argument | Type | Description |
 |-------|----------|------|-------------|
 | crawlObj | snappableFid *(required)* | String! | The unique identifier of the workload. |
+| crawlObjConnection | first | Int | Returns the first n elements from the list. |
+| crawlObjConnection | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
+| crawlObjConnection | last | Int | Returns the last n elements from the list. |
+| crawlObjConnection | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | fileResultConnection | first | Int | Returns the first n elements from the list. |
 | fileResultConnection | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
 | fileResultConnection | last | Int | Returns the last n elements from the list. |

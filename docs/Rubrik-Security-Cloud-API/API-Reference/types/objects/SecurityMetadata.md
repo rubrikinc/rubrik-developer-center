@@ -48,4 +48,4 @@ Represents security metadata of a workload.
 - [AzureCosmosNosqlContainer.securityMetadata](AzureCosmosNosqlContainer.md)
 - [AzureCosmosNosqlDatabase.securityMetadata](AzureCosmosNosqlDatabase.md)
 - [AzureDevOpsOrganization.securityMetadata](AzureDevOpsOrganization.md)
-- *…and 399 more*
+- *…and 402 more*

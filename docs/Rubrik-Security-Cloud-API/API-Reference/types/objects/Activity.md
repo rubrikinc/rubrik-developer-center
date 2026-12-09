@@ -17,5 +17,6 @@ An activity that occurred on RSC or a Rubrik cluster.
 | progress | String | The current progress of this activity. |
 | severity | [ActivitySeverityEnum](../enums/ActivitySeverityEnum.md)! | The severity of this activity. |
 | status | [ActivityStatusEnum](../enums/ActivityStatusEnum.md)! | The status of this activity. |
+| templateName | String! | The name of the template that generated this activity. Empty for older activities that were stored without a template name. |
 | time | [DateTime](../scalars/DateTime.md)! | The time at which this activity occurred. |
 | type | [ActivityTypeEnum](../enums/ActivityTypeEnum.md)! | The type of this activity. |

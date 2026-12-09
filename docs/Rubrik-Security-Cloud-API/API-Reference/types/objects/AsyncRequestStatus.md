@@ -260,6 +260,8 @@ Supported in v5.0+
 
 **Referenced by**
 
+- [ActiveDirectoryComparisonSnapshotInfo.downloadStatus](ActiveDirectoryComparisonSnapshotInfo.md)
+- [ActiveDirectoryComparisonSnapshotInfo.onDemandStatus](ActiveDirectoryComparisonSnapshotInfo.md)
 - [ActiveDirectoryForestRestoreStatus.status](ActiveDirectoryForestRestoreStatus.md)
 - [AddDb2InstanceReply.asyncRequestStatus](AddDb2InstanceReply.md)
 - [AddManagedVolumeReply.asyncRequestStatus](AddManagedVolumeReply.md)
@@ -288,6 +290,4 @@ Supported in v5.0+
 - [PatchMysqldbInstanceResponse.asyncRequestStatus](PatchMysqldbInstanceResponse.md)
 - [PatchPostgresDbClusterResponse.asyncRequestStatus](PatchPostgresDbClusterResponse.md)
 - [PatchSapHanaSystemReply.asyncRequestStatus](PatchSapHanaSystemReply.md)
-- [PitRestoreMysqldbInstanceResponse.asyncRequestStatus](PitRestoreMysqldbInstanceResponse.md)
-- [PitRestorePostgresDbClusterResponse.asyncRequestStatus](PitRestorePostgresDbClusterResponse.md)
-- *…and 6 more*
+- *…and 8 more*

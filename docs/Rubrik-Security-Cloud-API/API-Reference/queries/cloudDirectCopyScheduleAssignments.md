@@ -47,6 +47,7 @@ ListCloudDirectCopyScheduleAssignments returns the assignments matching schedule
             {
               "assignmentId": "00000000-0000-0000-0000-000000000000",
               "clusterUuid": "00000000-0000-0000-0000-000000000000",
+              "prefix": "example-string",
               "scheduleId": "00000000-0000-0000-0000-000000000000",
               "shareId": "00000000-0000-0000-0000-000000000000"
             }

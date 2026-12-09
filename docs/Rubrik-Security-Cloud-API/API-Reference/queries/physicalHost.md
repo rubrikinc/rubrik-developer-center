@@ -54,6 +54,7 @@ Details of a physical host for a given ID.
         rbsVersion
         replicatedObjectCount
         resourceInfo
+        serialNumber
         slaAssignment
         slaPauseStatus
         vfdState

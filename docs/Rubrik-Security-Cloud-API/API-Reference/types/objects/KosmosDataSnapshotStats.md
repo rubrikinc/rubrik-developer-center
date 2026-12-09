@@ -16,6 +16,7 @@ The Statistics of the Kosmos workload Snapshots.
 **Referenced by**
 
 - [IrisdbInstanceAppMetadata.stats](IrisdbInstanceAppMetadata.md)
+- [K8sPostgresDbClusterAppMetadata.stats](K8sPostgresDbClusterAppMetadata.md)
 - [KosmosWorkloadAppMetadata.stats](KosmosWorkloadAppMetadata.md)
 - [MariadbInstanceAppMetadata.stats](MariadbInstanceAppMetadata.md)
 - [MysqldbInstanceAppMetadata.stats](MysqldbInstanceAppMetadata.md)

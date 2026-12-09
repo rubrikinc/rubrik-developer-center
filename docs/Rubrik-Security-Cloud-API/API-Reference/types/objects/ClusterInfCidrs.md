@@ -15,4 +15,3 @@ Cluster interface CIDR map.
 **Referenced by**
 
 - [AwsComputeSettings.clusterInterfaceCidrs](AwsComputeSettings.md)
-- [ListCidrsForComputeSettingReply.clusterInterfaceCidrs](ListCidrsForComputeSettingReply.md)

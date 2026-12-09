@@ -141,6 +141,8 @@ A generic hierarchy object.
 - [JiraProject](../objects/JiraProject.md)
 - [K8sCluster](../objects/K8sCluster.md)
 - [K8sNamespace](../objects/K8sNamespace.md)
+- [K8sPostgresDatabase](../objects/K8sPostgresDatabase.md)
+- [K8sPostgresDbCluster](../objects/K8sPostgresDbCluster.md)
 - [KubernetesCluster](../objects/KubernetesCluster.md)
 - [KubernetesLabel](../objects/KubernetesLabel.md)
 - [KubernetesNamespaceType](../objects/KubernetesNamespaceType.md)

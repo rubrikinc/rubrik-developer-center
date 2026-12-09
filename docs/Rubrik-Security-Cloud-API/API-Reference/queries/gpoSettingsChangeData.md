@@ -49,6 +49,8 @@ Returns the Group Policy Object (GPO) settings changed by a change event, from t
             "data": "example-string",
             "domainSid": "example-string",
             "gpoId": "example-string",
+            "hasMore": true,
+            "offset": 0,
             "snapshotId": "example-string"
           },
           "labelPaths": [

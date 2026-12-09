@@ -1,6 +1,6 @@
 # hierarchyObject
 
-*No description available.*
+Returns a single hierarchy object. Permission checks are performed against the ViewInventory operation.
 
 ## Arguments
 

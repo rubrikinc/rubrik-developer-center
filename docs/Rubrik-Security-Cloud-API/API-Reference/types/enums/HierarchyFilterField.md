@@ -266,6 +266,8 @@ Fields for filtering hierarchy objects.
 | K8S_CLUSTER_NAME | Filter based on Kubernetes cluster name. |
 | K8S_CLUSTER_STATUS | Filter by the status of the K8s cluster. |
 | K8S_NAMESPACE_ID | Filter according to the Kubernetes namespace IDs. |
+| K8S_POSTGRES_DB_CLUSTER_DEPLOYMENT_MODEL | Filter Kubernetes PostgreSQL database clusters by deployment model. Pass one or more of STANDALONE and CNPG. |
+| K8S_POSTGRES_DB_CLUSTER_STATUS | Filter Kubernetes PostgreSQL database clusters by status. Pass one or more of OK, WARNING, ERROR and UNKNOWN. A cluster with no reported status matches OK, and one with an unrecognized status matches UNKNOWN. |
 | K8S_PS_CREATION_TYPE | Filter ProtectionSet objects based on the creation type. |
 | K8S_PS_SCOPE_TYPE | Filter ProtectionSet objects based on the scope type. |
 | KUPR_CDM_CLUSTER_ID | Filter Kubernetes clusters based on associated Rubrik cluster. Since the Kubernetes cluster is natively managed by Rubrik SaaS, a separate filter is used. |
@@ -287,6 +289,7 @@ Fields for filtering hierarchy objects.
 | MANAGED_VOLUME_TYPE | Filter Managed Volume Type. |
 | MARIADB_DATABASE_CDM_ID | Filter MariaDB databases by their CDM-assigned identifier. |
 | MARIADB_HOST_CONNECTION_STATUS | Filter MariaDB instances by their host connection status. |
+| MARIADB_INSTANCE_CLUSTER_MODE | Filter MariaDB instances by cluster mode. Pass texts = ["HA"] to keep only high-availability instances, or ["STANDALONE"] to keep only single-instance ones. Any instance that is not high-availability is treated as STANDALONE. |
 | MARIADB_INSTANCE_ID | Filter the MariaDB Databases based on its Instance Id. |
 | MIGRATED_HOSTS_WITH_GHOST_OBJECTS | Filter to show all migrated hosts, including ghost objects. |
 | MIGRATED_HOST_SHARES_WITH_GHOST_OBJECTS | Filter to show all migrated host shares, including ghost objects. |

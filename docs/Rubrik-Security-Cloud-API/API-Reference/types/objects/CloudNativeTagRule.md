@@ -15,6 +15,7 @@ Cloud-native tag rule.
 | objectPauseStatus | [ObjectPauseStatus](ObjectPauseStatus.md) | Pause status of the tag rule. |
 | objectType | [ManagedObjectType](../enums/ManagedObjectType.md)! | Object type to which the tag rule will be applied. |
 | rscNativeObjectPendingSla | [CompactSlaDomain](CompactSlaDomain.md) | SLA Domain assignment which is pending on the Rubrik Security Cloud native objects. |
+| rscPendingObjectPauseAssignment | [PendingObjectPauseAssignmentStatus](../enums/PendingObjectPauseAssignmentStatus.md) | Pending pause or unpause assignment for the tag rule. |
 | tag | [TagRuleTag](TagRuleTag.md) | Tag for the tag rule. |
 | tagConditions | [CloudNativeTagConditionOutput](CloudNativeTagConditionOutput.md) | Tag conditions for the tag rule. |
 

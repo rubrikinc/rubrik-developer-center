@@ -17,6 +17,7 @@ Paginated list of KosmosParentHierarchyObjectPhysicalChildType objects with addi
 
 - [InformixInstance.physicalChildConnection](InformixInstance.md)
 - [IrisdbInstance.physicalChildConnection](IrisdbInstance.md)
+- [K8sPostgresDbCluster.physicalChildConnection](K8sPostgresDbCluster.md)
 - KosmosParentHierarchyObjectType.physicalChildConnection
 - [MariadbInstance.physicalChildConnection](MariadbInstance.md)
 - [MysqldbInstance.physicalChildConnection](MysqldbInstance.md)

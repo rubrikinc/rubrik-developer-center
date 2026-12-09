@@ -32,6 +32,7 @@ Supported in v9.2+ Different steps in the forest recovery job.
 | FOREST_RECOVERY_STEP_RAISE_AND_INVALIDATE_RID_POOL | Raise and invalidate RID pool. |
 | FOREST_RECOVERY_STEP_REBOOT_INTO_NORMAL_MODE | Reboot into normal mode. |
 | FOREST_RECOVERY_STEP_REBOOT_TO_DSRM_MODE | Reboot into Directory Services Restore Mode. |
+| FOREST_RECOVERY_STEP_REGISTER_DNS_RECORDS | Register DNS records. |
 | FOREST_RECOVERY_STEP_REMOVE_GC | Remove Global Catalog. |
 | FOREST_RECOVERY_STEP_REPLICATION_HEALTH_CHECK | Check replication health. |
 | FOREST_RECOVERY_STEP_RESTORE_FROM_BACKUP | Restore data from backup. |

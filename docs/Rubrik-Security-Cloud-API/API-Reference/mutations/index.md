@@ -625,7 +625,6 @@
 ## L
 
 [linuxRbsBulkInstall](linuxRbsBulkInstall.md)  
-[listCidrsForComputeSetting](listCidrsForComputeSetting.md)  
 [lockCyberRecovery](lockCyberRecovery.md)  
 [lockUsersByAdmin](lockUsersByAdmin.md)  
 [logoutFromRubrikSupportPortal](logoutFromRubrikSupportPortal.md)  
@@ -691,6 +690,7 @@
 [promoteHostPostForestRestore](promoteHostPostForestRestore.md)  
 [promoteReaderTarget](promoteReaderTarget.md)  
 [provisionCloudDirectCloudVm](provisionCloudDirectCloudVm.md)  
+[provisionCloudDirectContainer](provisionCloudDirectContainer.md)  
 [putSmbConfiguration](putSmbConfiguration.md)  
 
 ## Q
@@ -862,6 +862,7 @@
 [setupCdmTotp](setupCdmTotp.md)  
 [setupCloudNativeSqlServerBackup](setupCloudNativeSqlServerBackup.md)  
 [setupDisk](setupDisk.md)  
+[startActiveDirectorySnapshotComparison](startActiveDirectorySnapshotComparison.md)  
 [startAwsExocomputeDisableJob](startAwsExocomputeDisableJob.md)  
 [startAwsNativeAccountDisableJob](startAwsNativeAccountDisableJob.md)  
 [startAwsNativeEc2InstanceSnapshotsJob](startAwsNativeEc2InstanceSnapshotsJob.md)  

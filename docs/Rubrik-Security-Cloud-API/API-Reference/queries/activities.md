@@ -70,7 +70,7 @@ List of activities.
                 "activityProvider": "ENTRA_ID_AUDIT_LOG",
                 "activityType": "EVENT_TYPE_AUTHENTICATION",
                 "actorIpAddress": "example-string",
-                "actorState": "ACTOR_STATE_IDENTIFIED",
+                "actorState": "ACTOR_STATE_CANDIDATE",
                 "category": "ACTIVITY_CATEGORY_ACL_CHANGE"
               }
             ]

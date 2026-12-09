@@ -71,6 +71,7 @@ Inventory Card options that the user can select as a workload.
 | PURE_STORAGE | Inventory Card is Pure Storage. |
 | S3_TABLES_ICEBERG | Inventory card is AWS S3 Tables Iceberg. |
 | SALESFORCE | Inventory card is Salesforce. |
+| SANGFOR | Inventory Card is Sangfor. |
 | SAP_HANA | Inventory Card is Sap Hana. |
 | SNAPMIRROR | Inventory Card is Snapmirror. |
 | SQL_SERVER_DBS_CDM | Inventory Card is SQL Server DBs. |

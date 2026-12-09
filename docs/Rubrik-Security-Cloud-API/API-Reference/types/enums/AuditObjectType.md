@@ -9,8 +9,10 @@ Represents all the object types for which we expect to see audits.
 | ACTIVE_DIRECTORY_DOMAIN | Active Directory domain. |
 | ACTIVE_DIRECTORY_DOMAIN_CONTROLLER | Active Directory domain controller. |
 | ACTIVE_DIRECTORY_FOREST | Active Directory forest. |
+| AD_OBJECT_LOCK_POLICY | Active Directory Object Lock policy. |
 | AGENT_CLOUD_ALERT | Agent Cloud alert object. |
 | AGENT_CLOUD_CONNECTION | Agent Cloud connection object. |
+| AGENT_CLOUD_MCP_SERVER | Agent Cloud governed MCP server object. |
 | AGENT_CLOUD_POLICY | Agent Cloud policy object. |
 | AGENT_CLOUD_REWIND_OBJECT | Agent Cloud rewind object. |
 | AGENT_CLOUD_VIOLATION | Agent Cloud violation object. |
@@ -274,7 +276,12 @@ Represents all the object types for which we expect to see audits.
 | VCF_FLEET | VMware Cloud Foundation (VCF) fleet. An inventory hierarchy level above the VCF instances, not a protectable object. |
 | VCF_INSTANCE | VMware Cloud Foundation (VCF) instance. An inventory hierarchy level between a fleet and its vCenters, not a protectable object. |
 | VMWARE_COMPUTE_CLUSTER | VMware compute cluster. |
+| VMWARE_HOST | VMware host. |
 | VMWARE_MOUNT | Vmware Mount object. |
+| VMWARE_NAMESPACE | VMware vSphere Namespace on a Supervisor. |
+| VMWARE_SUPERVISOR | VMware vSphere Supervisor, the Kubernetes control plane that runs virtual machines. |
+| VMWARE_TAG | VMware vSphere tag. |
+| VMWARE_TAG_CATEGORY | VMware vSphere tag category. |
 | VMWARE_VM | VMware virtual machine. |
 | VOLUME_GROUP | Volume group. |
 | WEBHOOK | Webhook object. |

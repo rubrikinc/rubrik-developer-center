@@ -33,6 +33,7 @@ Type of objects managed by SLA Domains.
 | GCP_CLOUD_SQL_OBJECT_TYPE | GCP Cloud SQL object. |
 | GCP_GCS_BUCKET_OBJECT_TYPE | GCP Cloud Storage bucket object. SLA Domains are assignable at the project and bucket levels; the bucket is the object that is backed up. |
 | GCP_OBJECT_TYPE | GCP object. |
+| GCP_SPANNER_OBJECT_TYPE | GCP Spanner object. SLA Domains are assignable at the instance and database levels; the database is the object that is backed up, and an instance-level SLA Domain cascades to the databases beneath it. |
 | GITHUB_OBJECT_TYPE | GitHub object. |
 | GLUE_ICEBERG_TABLE_OBJECT_TYPE | Glue Iceberg Table object. |
 | GOOGLE_WORKSPACE_OBJECT_TYPE | Google Workspace object. |

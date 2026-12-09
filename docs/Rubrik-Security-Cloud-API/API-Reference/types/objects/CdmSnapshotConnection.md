@@ -27,6 +27,7 @@ Paginated list of CdmSnapshot objects. Each page of the results includes at most
 - [HypervisorVirtualMachineV1.snapshotConnection](HypervisorVirtualMachineV1.md)
 - [InformixInstance.snapshotConnection](InformixInstance.md)
 - [IrisdbInstance.snapshotConnection](IrisdbInstance.md)
+- [K8sPostgresDbCluster.snapshotConnection](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.snapshotConnection
 - [KubernetesProtectionSet.snapshotConnection](KubernetesProtectionSet.md)
 - [KubernetesVirtualMachine.snapshotConnection](KubernetesVirtualMachine.md)
@@ -44,5 +45,4 @@ Paginated list of CdmSnapshot objects. Each page of the results includes at most
 - [OlvmVirtualMachineV1.snapshotConnection](OlvmVirtualMachineV1.md)
 - [OpenstackImage.snapshotConnection](OpenstackImage.md)
 - [OpenstackVirtualMachine.snapshotConnection](OpenstackVirtualMachine.md)
-- [OracleDataGuardGroup.snapshotConnection](OracleDataGuardGroup.md)
-- *…and 15 more*
+- *…and 16 more*

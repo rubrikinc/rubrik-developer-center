@@ -7,6 +7,8 @@ Enum representing the cluster's knowledge of a disk state.
 | Value | Description |
 |-------|-------------|
 | ACTIVE | Mounted disk. |
+| DEGRADED_PRE_REPAIR | Disk is degraded but still serving data and needs repair (e.g., sg_reset). The degraded-disk counterpart of PRE_REPAIR. |
+| DEGRADED_REPAIR | Degraded disk is under repair (e.g., sg_reset). The degraded-disk counterpart of REPAIR. |
 | FAILED | Mounted disk continuously failing health checks. |
 | LOCKED | Self encrypting disk in locked state (only for appliances supporting hardware encryption). |
 | MISSING | Disk present in node table but not on the node. |

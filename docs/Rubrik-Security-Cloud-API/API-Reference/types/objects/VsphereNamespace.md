@@ -2,7 +2,7 @@
 
 A vSphere Namespace.
 
-**Implements:** [CdmHierarchyObject](../interfaces/CdmHierarchyObject.md), [HierarchyObject](../interfaces/HierarchyObject.md), [VsphereVcenterDescendantType](../interfaces/VsphereVcenterDescendantType.md), [VsphereSupervisorDescendantType](../interfaces/VsphereSupervisorDescendantType.md), [VsphereVcenterSupervisorChildType](../interfaces/VsphereVcenterSupervisorChildType.md), [VsphereSupervisorChildType](../interfaces/VsphereSupervisorChildType.md)
+**Implements:** [CdmHierarchyObject](../interfaces/CdmHierarchyObject.md), [HierarchyObject](../interfaces/HierarchyObject.md), [VsphereVcenterDescendantType](../interfaces/VsphereVcenterDescendantType.md), [VsphereSupervisorDescendantType](../interfaces/VsphereSupervisorDescendantType.md), [VsphereVcenterSupervisorChildType](../interfaces/VsphereVcenterSupervisorChildType.md), [VsphereSupervisorChildType](../interfaces/VsphereSupervisorChildType.md), [VcfaProjectChildType](../interfaces/VcfaProjectChildType.md)
 
 ## Fields
 
@@ -39,6 +39,7 @@ A vSphere Namespace.
 | slaAssignment | [SlaAssignmentTypeEnum](../enums/SlaAssignmentTypeEnum.md)! | SLA Domain assignment type for this object. |
 | slaPauseStatus | Boolean! | Pause status of the effective SLA Domain of the hierarchy object. |
 | snapshotConsistencyMandate | [ConsistencyLevelEnum](../enums/ConsistencyLevelEnum.md)! | Consistency level mandated for snapshots under this Namespace. |
+| snapshotConsistencySource | String | ID of the object from which the snapshot consistency mandate is inherited. |
 | snapshotDistribution | [SnapshotDistribution](SnapshotDistribution.md)! | Distribution of the snapshots of the hierarchy object. |
 | status | [VsphereNamespaceStatus](../enums/VsphereNamespaceStatus.md)! | Status of the Namespace. |
 | supervisorId | [UUID](../scalars/UUID.md) | RSC id of the Supervisor that owns the Namespace. Null when the Namespace has no Supervisor. |

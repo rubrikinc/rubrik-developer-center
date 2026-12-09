@@ -85,6 +85,8 @@ A Rubrik CDM Managed Hierarchy object.
 - [InformixInstance](../objects/InformixInstance.md)
 - [IrisdbDatabase](../objects/IrisdbDatabase.md)
 - [IrisdbInstance](../objects/IrisdbInstance.md)
+- [K8sPostgresDatabase](../objects/K8sPostgresDatabase.md)
+- [K8sPostgresDbCluster](../objects/K8sPostgresDbCluster.md)
 - [KubernetesCluster](../objects/KubernetesCluster.md)
 - [KubernetesLabel](../objects/KubernetesLabel.md)
 - [KubernetesNamespaceType](../objects/KubernetesNamespaceType.md)

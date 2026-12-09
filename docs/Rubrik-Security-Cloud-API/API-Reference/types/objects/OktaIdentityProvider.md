@@ -8,6 +8,7 @@ Represents an Okta Identity Provider backed up from a tenant snapshot. Field set
 |-------|------|-------------|
 | assignedGroupsCount | Int! | Number of groups assigned to this IdP via JIT provisioning settings -- computed from the IdP DAO's assignment-groups array. |
 | id | String! | Unique object ID of the identity provider (UUID). |
+| identityProviderSchema | [OktaApplicationSchema](OktaApplicationSchema.md) | The identity provider's user profile schema in the snapshot. Null when the snapshot holds no schema for the identity provider. Only the identity providers list fills it. |
 | matchAttribute | String! | Subject match descriptor: `subject.matchAttribute` when set (only for matchType=CUSTOM_ATTRIBUTE), else a humanized `subject.matchType` (e.g. "Username", "Email"). Empty when the IdP carries no subject mapping. |
 | name | String! | Display name (e.g. "Azure AD - prod"). |
 | profileMappingStatus | [OktaProfileMappingStatus](../enums/OktaProfileMappingStatus.md)! | Whether profile mappings were configured for this IdP at backup time. |

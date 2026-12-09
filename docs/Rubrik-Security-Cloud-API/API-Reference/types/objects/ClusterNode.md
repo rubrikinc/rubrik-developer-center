@@ -6,7 +6,7 @@ Rubrik cluster node.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| assetId | String | Hardware serial number of the node. Absent for virtual and cloud nodes, and for Rubrik clusters below CDM 9.7.0. |
+| assetId | String | Hardware serial number of the node. Absent for virtual and cloud nodes, and for Rubrik clusters below CDM 9.7.0. On multi-node appliances every node in a chassis can report the same value; use boardSerialNumber to identify an individual node. |
 | brikId | String! | Brik ID of the Rubrik cluster node. |
 | clusterId | [UUID](../scalars/UUID.md)! | Rubrik cluster ID. |
 | cpuCores | Int | CPU cores count of the Rubrik cluster node. |

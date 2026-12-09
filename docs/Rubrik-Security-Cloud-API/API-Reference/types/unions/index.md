@@ -1,6 +1,6 @@
 # Unions
 
-38 types.
+40 types.
 
 [AccessMethodDetailsType](AccessMethodDetailsType.md)  
 [ActionTypes](ActionTypes.md)  
@@ -24,6 +24,8 @@
 [MonthlyDaySpecification](MonthlyDaySpecification.md)  
 [NestedFilterConfig](NestedFilterConfig.md)  
 [NfAnomalyResultGroupByInfo](NfAnomalyResultGroupByInfo.md)  
+[OktaBehaviorDetectionSettingsUnion](OktaBehaviorDetectionSettingsUnion.md)  
+[OktaGeneralSecuritySettingDetailUnion](OktaGeneralSecuritySettingDetailUnion.md)  
 [OnPremAdPrincipalTypeSpecificMetadata](OnPremAdPrincipalTypeSpecificMetadata.md)  
 [PcrImagePullDetails](PcrImagePullDetails.md)  
 [PolarisSnapshotGroupByInfo](PolarisSnapshotGroupByInfo.md)  

@@ -17,6 +17,7 @@ A single label Rule.
 | objectPauseStatus | [ObjectPauseStatus](ObjectPauseStatus.md) | Pause status of the label rule. |
 | objectType | [ManagedObjectType](../enums/ManagedObjectType.md)! | Object type for which the label rule is applicable. |
 | rscNativeObjectPendingSla | [CompactSlaDomain](CompactSlaDomain.md) | SLA Domain assignment which is pending on the Rubrik Security Cloud native objects. |
+| rscPendingObjectPauseAssignment | [PendingObjectPauseAssignmentStatus](../enums/PendingObjectPauseAssignmentStatus.md) | Pending pause or unpause assignment for the label rule. |
 
 ## Used By
 

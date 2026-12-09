@@ -16,6 +16,7 @@ Supported in v5.0+
 | postBackupScript | String | Supported in v5.0+ Script to run after backup of this Fileset ends. |
 | preBackupScript | String | Supported in v5.0+ Script to run before backup of this Fileset starts. |
 | protectionDate | [DateTime](../scalars/DateTime.md) | Supported in v5.0+ |
+| slaProtection | [SlaProtection](SlaProtection.md) | Supported in v9.7 How the fileset is protected, computed by the Rubrik cluster from the effective SLA Domain of the fileset. Use this, not effectiveSlaDomainId or configuredSlaDomainId, to display the protection of the fileset. |
 | snapshotCount | Int! | Required. Supported in v5.0+ |
 | snapshots | [[FilesetSnapshotSummary](FilesetSnapshotSummary.md)!]! | Supported in v5.0+ |
 

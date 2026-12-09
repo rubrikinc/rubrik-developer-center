@@ -17,6 +17,7 @@ Kosmos Workload Recoverable Range.
 
 - [InformixInstance.recoverableRanges](InformixInstance.md)
 - [IrisdbInstance.recoverableRanges](IrisdbInstance.md)
+- [K8sPostgresDbCluster.recoverableRanges](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.recoverableRanges
 - [MariadbInstance.recoverableRanges](MariadbInstance.md)
 - [MysqldbInstance.recoverableRanges](MysqldbInstance.md)

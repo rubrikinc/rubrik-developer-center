@@ -17,6 +17,7 @@ Paginated list of KosmosParentHierarchyObjectDescendantType objects with additio
 
 - [InformixInstance.descendantConnection](InformixInstance.md)
 - [IrisdbInstance.descendantConnection](IrisdbInstance.md)
+- [K8sPostgresDbCluster.descendantConnection](K8sPostgresDbCluster.md)
 - KosmosParentHierarchyObjectType.descendantConnection
 - [MariadbInstance.descendantConnection](MariadbInstance.md)
 - [MysqldbInstance.descendantConnection](MysqldbInstance.md)

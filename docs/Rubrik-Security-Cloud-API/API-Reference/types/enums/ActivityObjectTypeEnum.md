@@ -334,6 +334,10 @@ Represents different types of activity objects.
 | VCF_FLEET | VMware Cloud Foundation (VCF) fleet. An inventory hierarchy level above the VCF instances, not a protectable object. |
 | VCF_INSTANCE | VMware Cloud Foundation (VCF) instance. An inventory hierarchy level between a fleet and its vCenters, not a protectable object. |
 | VMWARE_HOST | VMware host. |
+| VMWARE_NAMESPACE | VMware vSphere Namespace on a Supervisor. |
+| VMWARE_SUPERVISOR | VMware vSphere Supervisor, the Kubernetes control plane that runs virtual machines. |
+| VMWARE_TAG | VMware vSphere tag. |
+| VMWARE_TAG_CATEGORY | VMware vSphere tag category. |
 | Vcd | VCD. |
 | VcdVapp | VCD vApp. |
 | Vcenter | VCenter. |

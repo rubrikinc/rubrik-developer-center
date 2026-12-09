@@ -11,6 +11,7 @@ User audit object type.
 | ACTIVE_DIRECTORY_FOREST | Active Directory forest type. |
 | AGENT_CLOUD_ALERT | Agent Cloud alert object type. |
 | AGENT_CLOUD_CONNECTION | Agent Cloud connection object type. |
+| AGENT_CLOUD_MCP_SERVER | Agent Cloud governed MCP server object type. |
 | AGENT_CLOUD_POLICY | Agent Cloud policy object type. |
 | AGENT_CLOUD_REWIND_OBJECT | Agent Cloud rewind object type. |
 | AGENT_CLOUD_VIOLATION | Agent Cloud violation object type. |

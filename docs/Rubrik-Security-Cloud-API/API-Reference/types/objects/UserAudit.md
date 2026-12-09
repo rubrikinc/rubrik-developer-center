@@ -19,6 +19,7 @@ An audit triggered by a user.
 | orgName | String | The organization name of this user audit. |
 | severity | [UserAuditSeverityEnum](../enums/UserAuditSeverityEnum.md) | The severity of the user audit. |
 | status | [UserAuditStatusEnum](../enums/UserAuditStatusEnum.md)! | The status of the user audit. |
+| templateName | String! | The name of the template that generated the audit. Empty for audits stored without a template name. |
 | time | [DateTime](../scalars/DateTime.md)! | The time the user audit occurred. |
 | userName | String | The username of the user who triggered the user audit. |
 | userNote | String | Optional user note. |

@@ -53,6 +53,7 @@ A Kosmos leaf object in the hierarchy.
 ## Implemented By
 
 - [IrisdbDatabase](../objects/IrisdbDatabase.md)
+- [K8sPostgresDatabase](../objects/K8sPostgresDatabase.md)
 - [MariadbDatabase](../objects/MariadbDatabase.md)
 - [MysqldbDatabase](../objects/MysqldbDatabase.md)
 - [PostgreSQLDatabase](../objects/PostgreSQLDatabase.md)

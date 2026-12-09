@@ -45,7 +45,8 @@ Lists the cloud native label rules for an object type, with filtering and sortin
               "hasPermissionToModify": true,
               "id": "example-string",
               "name": "example-string",
-              "objectType": "ACTIVE_DIRECTORY_DOMAIN"
+              "objectType": "ACTIVE_DIRECTORY_DOMAIN",
+              "rscPendingObjectPauseAssignment": "NO_PENDING_PAUSE_ASSIGNMENT"
             }
           ]
         }

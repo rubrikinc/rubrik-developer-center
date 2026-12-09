@@ -38,6 +38,7 @@ An Azure Native Resource Group. Refers to a collection of resources in which mul
 | objectPauseStatus | [ObjectPauseStatus](ObjectPauseStatus.md) | Pause status of the hierarchy object. |
 | objectType | [HierarchyObjectTypeEnum](../enums/HierarchyObjectTypeEnum.md)! | Type of this object. |
 | physicalPath | [[PathNode](PathNode.md)!]! | Sequential list of the physical ancestors of this object. |
+| protectedObjectTypeToPauseStatus | [[ProtectedObjectTypeToPauseStatus](ProtectedObjectTypeToPauseStatus.md)!] | A list of mappings between protected object types and their pause status. |
 | protectedObjectTypeToSla | [[ProtectedObjectTypeToSla](ProtectedObjectTypeToSla.md)!]! | A list of mappings between protected object types and SLA Domains. |
 | region | [AzureNativeRegion](../enums/AzureNativeRegion.md)! | Azure region associated with the Resource Group. |
 | rscNativeObjectPendingSla | [CompactSlaDomain](CompactSlaDomain.md) | SLA Domain assignment which is pending on the Rubrik Security Cloud native objects. |

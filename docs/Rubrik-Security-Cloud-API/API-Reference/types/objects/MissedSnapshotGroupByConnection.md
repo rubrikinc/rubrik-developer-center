@@ -25,6 +25,7 @@ Paginated list of MissedSnapshotGroupBy objects. Each page of the results includ
 - [HypervisorVirtualMachineV1.missedSnapshotGroupByConnection](HypervisorVirtualMachineV1.md)
 - [InformixInstance.missedSnapshotGroupByConnection](InformixInstance.md)
 - [IrisdbInstance.missedSnapshotGroupByConnection](IrisdbInstance.md)
+- [K8sPostgresDbCluster.missedSnapshotGroupByConnection](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.missedSnapshotGroupByConnection
 - [KubernetesProtectionSet.missedSnapshotGroupByConnection](KubernetesProtectionSet.md)
 - [KubernetesVirtualMachine.missedSnapshotGroupByConnection](KubernetesVirtualMachine.md)
@@ -44,5 +45,4 @@ Paginated list of MissedSnapshotGroupBy objects. Each page of the results includ
 - [OracleDatabase.missedSnapshotGroupByConnection](OracleDatabase.md)
 - [PingFederateClusterV1.missedSnapshotGroupByConnection](PingFederateClusterV1.md)
 - [PostgreSQLDbCluster.missedSnapshotGroupByConnection](PostgreSQLDbCluster.md)
-- [ProxmoxVirtualMachineV1.missedSnapshotGroupByConnection](ProxmoxVirtualMachineV1.md)
-- *…and 11 more*
+- *…and 12 more*

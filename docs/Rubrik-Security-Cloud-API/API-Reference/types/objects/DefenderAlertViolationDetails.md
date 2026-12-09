@@ -6,7 +6,9 @@ Microsoft Defender for Identity alert violation details.
 
 | Field | Type | Description |
 |-------|------|-------------|
+| actorDomainFid | String! | Rubrik's identifier for the domain or tenant the actor identity belonged to when the alert was ingested. |
 | actorIdentityId | String! | Actor identity ID (principal ID). |
+| actorIdpType | [IdpType](../enums/IdpType.md)! | Identity provider of the actor identity when the alert was ingested. |
 | alertWebUrl | String! | Link to the Microsoft Security portal. |
 | defenderAlertId | String! | Unique alert ID from Defender. |
 | detectionDescription | String! | Full alert description. |

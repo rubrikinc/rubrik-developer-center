@@ -25,6 +25,7 @@ Paginated list of CdmSnapshotGroupBy objects. Each page of the results includes 
 - [HypervisorVirtualMachineV1.snapshotGroupByConnection](HypervisorVirtualMachineV1.md)
 - [InformixInstance.snapshotGroupByConnection](InformixInstance.md)
 - [IrisdbInstance.snapshotGroupByConnection](IrisdbInstance.md)
+- [K8sPostgresDbCluster.snapshotGroupByConnection](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.snapshotGroupByConnection
 - [KubernetesProtectionSet.snapshotGroupByConnection](KubernetesProtectionSet.md)
 - [KubernetesVirtualMachine.snapshotGroupByConnection](KubernetesVirtualMachine.md)
@@ -44,5 +45,4 @@ Paginated list of CdmSnapshotGroupBy objects. Each page of the results includes 
 - [OracleDatabase.snapshotGroupByConnection](OracleDatabase.md)
 - [PingFederateClusterV1.snapshotGroupByConnection](PingFederateClusterV1.md)
 - [PostgreSQLDbCluster.snapshotGroupByConnection](PostgreSQLDbCluster.md)
-- [ProxmoxVirtualMachineV1.snapshotGroupByConnection](ProxmoxVirtualMachineV1.md)
-- *…and 11 more*
+- *…and 12 more*

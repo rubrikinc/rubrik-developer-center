@@ -1,6 +1,6 @@
 # Interfaces
 
-224 types.
+225 types.
 
 [ActiveDirectoryDomainDescendantType](ActiveDirectoryDomainDescendantType.md)  
 [ActiveDirectoryDomainPhysicalChildType](ActiveDirectoryDomainPhysicalChildType.md)  
@@ -192,6 +192,7 @@
 [VcdTopLevelDescendantType](VcdTopLevelDescendantType.md)  
 [VcdVappDescendantType](VcdVappDescendantType.md)  
 [VcdVappLogicalChildType](VcdVappLogicalChildType.md)  
+[VcfaProjectChildType](VcfaProjectChildType.md)  
 [VsphereComputeClusterDescendantType](VsphereComputeClusterDescendantType.md)  
 [VsphereComputeClusterPhysicalChildType](VsphereComputeClusterPhysicalChildType.md)  
 [VsphereContentLibraryDescendantType](VsphereContentLibraryDescendantType.md)  

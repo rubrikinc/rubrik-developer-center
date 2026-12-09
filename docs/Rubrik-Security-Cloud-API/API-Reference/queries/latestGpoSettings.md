@@ -47,6 +47,8 @@ GetLatestGpoSettings returns the current GPO settings from the latest DC snapsho
             "data": "example-string",
             "domainSid": "example-string",
             "gpoId": "example-string",
+            "hasMore": true,
+            "offset": 0,
             "snapshotId": "example-string"
           }
         }

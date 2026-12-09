@@ -1,6 +1,6 @@
 # PolarisSpecificSnapshot
 
-Rubrik-specific information about snapshots of specific object types. Currently, this is only valid for Azure virtual machine, Azure storage account, AWS EC2, AWS S3, GCP GCE instance, GCP Cloud SQL instance, SaaS, and Okta tenant snapshots.
+Rubrik-specific information about snapshots of specific object types. Currently, this is only valid for Azure virtual machine, Azure storage account, AWS EC2, AWS S3, GCP GCE instance, GCP Cloud SQL instance, GCP Cloud Spanner database, SaaS, and Okta tenant snapshots.
 
 ## Fields
 
@@ -22,6 +22,7 @@ Rubrik-specific information about snapshots of specific object types. Currently,
 - [GcpBigQueryDatasetSpecificSnapshot](../objects/GcpBigQueryDatasetSpecificSnapshot.md)
 - [GcpNativeCloudSqlSpecificSnapshot](../objects/GcpNativeCloudSqlSpecificSnapshot.md)
 - [GcpNativeGceInstanceSpecificSnapshot](../objects/GcpNativeGceInstanceSpecificSnapshot.md)
+- [GcpSpannerDatabaseSpecificSnapshot](../objects/GcpSpannerDatabaseSpecificSnapshot.md)
 - [IcebergTableSpecificSnapshot](../objects/IcebergTableSpecificSnapshot.md)
 - [O365SiteSpecificSnapshot](../objects/O365SiteSpecificSnapshot.md)
 - [OktaTenantSpecificSnapshot](../objects/OktaTenantSpecificSnapshot.md)

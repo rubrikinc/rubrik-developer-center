@@ -38,6 +38,7 @@ Paginated list of user audit entries, newest first by default, up to 1,000 per p
           orgName
           severity
           status
+          templateName
           time
           userName
           userNote

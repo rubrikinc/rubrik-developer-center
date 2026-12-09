@@ -19,8 +19,11 @@ GCP GCS locations (multi-regions, dual-regions, and regions). See https://docs.c
 | ASIA_SOUTHEAST1 | Jurong West, Singapore. |
 | ASIA_SOUTHEAST2 | Jakarta, Indonesia. |
 | ASIA_SOUTHEAST3 | Bangkok, Thailand. |
+| AU | Australia dual-region (Sydney and Melbourne). Requires customPlacement with both regions. |
 | AUSTRALIA_SOUTHEAST1 | Sydney, Australia. |
 | AUSTRALIA_SOUTHEAST2 | Melbourne, Australia. |
+| CA | Canada dual-region (Montreal and Toronto). Requires customPlacement with both regions. |
+| DE | Germany dual-region (Frankfurt and Berlin). Requires customPlacement with both regions. |
 | EU | Multi-region: Data centers within member states of the European Union. |
 | EUR4 | Dual-region: Hamina, Finland + Eemshaven, Netherlands. |
 | EUR5 | Dual-region: St. Ghislain, Belgium + London, England. |
@@ -39,6 +42,8 @@ GCP GCS locations (multi-regions, dual-regions, and regions). See https://docs.c
 | EUROPE_WEST6 | Zurich, Switzerland. |
 | EUROPE_WEST8 | Milan, Italy. |
 | EUROPE_WEST9 | Paris, France. |
+| IN | India dual-region (Mumbai and Delhi). Requires customPlacement with both regions. |
+| IT | Italy dual-region (Milan and Turin). Requires customPlacement with both regions. |
 | ME_CENTRAL1 | Doha, Qatar. |
 | ME_CENTRAL2 | Dammam, Saudi Arabia. |
 | ME_WEST1 | Tel Aviv, Israel. |

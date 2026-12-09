@@ -25,6 +25,7 @@ Paginated list of CdmSnapshotGroupBySummary objects. Each page of the results in
 - [HypervisorVirtualMachineV1.snapshotGroupBySummary](HypervisorVirtualMachineV1.md)
 - [InformixInstance.snapshotGroupBySummary](InformixInstance.md)
 - [IrisdbInstance.snapshotGroupBySummary](IrisdbInstance.md)
+- [K8sPostgresDbCluster.snapshotGroupBySummary](K8sPostgresDbCluster.md)
 - KosmosSnappableHierarchyObjectType.snapshotGroupBySummary
 - [KubernetesProtectionSet.snapshotGroupBySummary](KubernetesProtectionSet.md)
 - [KubernetesVirtualMachine.snapshotGroupBySummary](KubernetesVirtualMachine.md)
@@ -44,5 +45,4 @@ Paginated list of CdmSnapshotGroupBySummary objects. Each page of the results in
 - [OracleDatabase.snapshotGroupBySummary](OracleDatabase.md)
 - [PingFederateClusterV1.snapshotGroupBySummary](PingFederateClusterV1.md)
 - [PostgreSQLDbCluster.snapshotGroupBySummary](PostgreSQLDbCluster.md)
-- [ProxmoxVirtualMachineV1.snapshotGroupBySummary](ProxmoxVirtualMachineV1.md)
-- *…and 11 more*
+- *…and 12 more*

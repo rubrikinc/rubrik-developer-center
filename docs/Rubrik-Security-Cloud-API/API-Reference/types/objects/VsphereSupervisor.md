@@ -39,6 +39,7 @@ A vSphere Supervisor.
 | slaAssignment | [SlaAssignmentTypeEnum](../enums/SlaAssignmentTypeEnum.md)! | SLA Domain assignment type for this object. |
 | slaPauseStatus | Boolean! | Pause status of the effective SLA Domain of the hierarchy object. |
 | snapshotConsistencyMandate | [ConsistencyLevelEnum](../enums/ConsistencyLevelEnum.md)! | Consistency level mandated for snapshots under this Supervisor. |
+| snapshotConsistencySource | String | ID of the object from which the snapshot consistency mandate is inherited. |
 | snapshotDistribution | [SnapshotDistribution](SnapshotDistribution.md)! | Distribution of the snapshots of the hierarchy object. |
 | status | [VsphereSupervisorStatus](../enums/VsphereSupervisorStatus.md)! | Status of the Supervisor. |
 | vCenterId | [UUID](../scalars/UUID.md)! | ID of the vCenter Server that hosts the vSphere Supervisor. |

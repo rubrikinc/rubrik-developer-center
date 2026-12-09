@@ -71,6 +71,7 @@ A physical host managed by Rubrik CDM.
 | replicatedObjects | [[CdmHierarchyObject](../interfaces/CdmHierarchyObject.md)!]! | Objects either replicated by this object or related to this object by replication. |
 | resourceInfo | String | Resource information associated with this physical host as a JSON string. |
 | securityMetadata | [SecurityMetadata](SecurityMetadata.md) | Security posture metadata. |
+| serialNumber | String | Hardware serial number reported by the Rubrik Backup Service from system firmware. Null when the serial cannot be read or is a firmware placeholder. Not unique: virtual machines and partitions of one physical machine can share a serial. Not verified by Rubrik. |
 | slaAssignment | [SlaAssignmentTypeEnum](../enums/SlaAssignmentTypeEnum.md)! | SLA Domain assignment type for this object. |
 | slaPauseStatus | Boolean! | Pause status of the effective SLA Domain of the hierarchy object. |
 | snapshotDistribution | [SnapshotDistribution](SnapshotDistribution.md)! | Distribution of the snapshots of the hierarchy object. |

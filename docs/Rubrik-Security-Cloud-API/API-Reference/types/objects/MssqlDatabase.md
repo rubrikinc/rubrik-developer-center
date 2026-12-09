@@ -82,7 +82,9 @@ SQL Server database.
 | Field | Argument | Type | Description |
 |-------|----------|------|-------------|
 | cdmGroupedSnapshots | first | Int | Returns the first n elements from the list. |
-| cdmGroupedSnapshots | after | String | Returns the elements in the list that occur after the specified cursor. |
+| cdmGroupedSnapshots | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
+| cdmGroupedSnapshots | last | Int | Returns the last n elements from the list. |
+| cdmGroupedSnapshots | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | cdmGroupedSnapshots | sortOrder | [SortOrder](../enums/SortOrder.md) | Sorts the order of results. |
 | cdmGroupedSnapshots | CdmSnapshotFilter | [[CdmSnapshotFilter](../inputs/CdmSnapshotFilter.md)!] | Filter CDM snapshots. |
 | cdmGroupedSnapshots | sortBy | [CdmSnapshotSortByEnum](../enums/CdmSnapshotSortByEnum.md) | Sorts snapshots by field. |
@@ -90,7 +92,9 @@ SQL Server database.
 | cdmGroupedSnapshots | timezoneOffset | Float | Offset based on the customer timezone. |
 | cdmGroupedSnapshots | timezone | [Timezone](../scalars/Timezone.md) | Time zone identifier string. For example, 'America/Los_Angeles' is used for the U.S. Pacific Time zone. |
 | cdmSnapshots | first | Int | Returns the first n elements from the list. |
-| cdmSnapshots | after | String | Returns the elements in the list that occur after the specified cursor. |
+| cdmSnapshots | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
+| cdmSnapshots | last | Int | Returns the last n elements from the list. |
+| cdmSnapshots | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | cdmSnapshots | sortOrder | [SortOrder](../enums/SortOrder.md) | Sorts the order of results. |
 | cdmSnapshots | CdmSnapshotFilter | [[CdmSnapshotFilter](../inputs/CdmSnapshotFilter.md)!] | Filter CDM snapshots. |
 | cdmSnapshots | sortBy | [CdmSnapshotSortByEnum](../enums/CdmSnapshotSortByEnum.md) | Sorts snapshots by field. |
@@ -128,17 +132,17 @@ SQL Server database.
 | snapshotConnection | sortBy | [CdmSnapshotSortByEnum](../enums/CdmSnapshotSortByEnum.md) | Sorts snapshots by field. |
 | snapshotConnection | sortOrder | [SortOrder](../enums/SortOrder.md) | Sorts the order of results. |
 | snapshotGroupByConnection | first | Int | Returns the first n elements from the list. |
-| snapshotGroupByConnection | after | String | Returns the elements in the list that occur after the specified cursor. |
+| snapshotGroupByConnection | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
 | snapshotGroupByConnection | last | Int | Returns the last n elements from the list. |
-| snapshotGroupByConnection | before | String | Returns the elements in the list that occur before the specified cursor. |
+| snapshotGroupByConnection | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | snapshotGroupByConnection | timezoneOffset | Float | Offset based on the customer timezone. |
 | snapshotGroupByConnection | filter | [CdmSnapshotFilterInput](../inputs/CdmSnapshotFilterInput.md) | Filter snapshot connection. |
 | snapshotGroupByConnection | groupBy *(required)* | [CdmSnapshotGroupByEnum](../enums/CdmSnapshotGroupByEnum.md)! | Groups snapshots by field. |
 | snapshotGroupByConnection | timezone | [Timezone](../scalars/Timezone.md) | Time zone identifier string. For example, 'America/Los_Angeles' is used for the U.S. Pacific Time zone. |
 | snapshotGroupBySummary | first | Int | Returns the first n elements from the list. |
-| snapshotGroupBySummary | after | String | Returns the elements in the list that occur after the specified cursor. |
+| snapshotGroupBySummary | after | String | An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results. |
 | snapshotGroupBySummary | last | Int | Returns the last n elements from the list. |
-| snapshotGroupBySummary | before | String | Returns the elements in the list that occur before the specified cursor. |
+| snapshotGroupBySummary | before | String | An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results. |
 | snapshotGroupBySummary | timezoneOffset | Float | Offset based on the customer timezone. |
 | snapshotGroupBySummary | timezone | [Timezone](../scalars/Timezone.md) | Time zone identifier string. For example, 'America/Los_Angeles' is used for the U.S. Pacific Time zone. |
 | snapshotGroupBySummary | filter | [CdmSnapshotFilterInput](../inputs/CdmSnapshotFilterInput.md) | Filter snapshot connection. |

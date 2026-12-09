@@ -66,6 +66,7 @@ Get list of physical hosts.
           rbsVersion
           replicatedObjectCount
           resourceInfo
+          serialNumber
           slaAssignment
           slaPauseStatus
           vfdState

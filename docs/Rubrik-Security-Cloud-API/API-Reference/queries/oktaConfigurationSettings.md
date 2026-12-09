@@ -1,0 +1,72 @@
+# oktaConfigurationSettings
+
+GetOktaConfigurationSettings returns the settings of an Okta policy or policy rule: where it sits among the other objects and a tree of its conditions and actions.
+
+## Arguments
+
+| Argument | Type | Description |
+|----------|------|-------------|
+| input *(required)* | [OktaConfigurationSettingsInput](../types/inputs/OktaConfigurationSettingsInput.md)! | Input required to retrieve the settings. |
+
+## Returns
+
+[OktaConfigurationSettings](../types/objects/OktaConfigurationSettings.md)!
+
+## Sample
+
+=== "Query"
+
+    ```graphql
+    query OktaConfigurationSettings($input: OktaConfigurationSettingsInput!) {
+      oktaConfigurationSettings(input: $input) {
+        description
+        isSystem
+        lastUpdated
+        nativeType
+        policyType
+        priority
+        rawJson
+        status
+        uniformJson
+      }
+    }
+    ```
+
+=== "Variables"
+
+    ```json
+    {
+      "input": {
+        "principalId": "example-string"
+      }
+    }
+    ```
+
+=== "Example Response"
+
+    ```json
+    {
+      "data": {
+        "oktaConfigurationSettings": {
+          "description": "example-string",
+          "isSystem": true,
+          "lastUpdated": "2024-01-01T00:00:00.000Z",
+          "nativeType": "AD_ATTRIBUTE_SCHEMA",
+          "policyType": "example-string",
+          "priority": 0,
+          "parent": {
+            "name": "example-string",
+            "nativeType": "AD_ATTRIBUTE_SCHEMA",
+            "principalId": "example-string",
+            "status": "DISABLED"
+          },
+          "root": {
+            "name": "example-string",
+            "nativeType": "AD_ATTRIBUTE_SCHEMA",
+            "principalId": "example-string",
+            "status": "DISABLED"
+          }
+        }
+      }
+    }
+    ```

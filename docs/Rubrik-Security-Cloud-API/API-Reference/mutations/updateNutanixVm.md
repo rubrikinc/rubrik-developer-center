@@ -20,6 +20,7 @@ v5.0-v8.0: Patch VM v8.1+: Patch virtual machine Supported in v5.0+ v5.0-v5.3: P
     mutation UpdateNutanixVm($input: UpdateNutanixVmInput!) {
       updateNutanixVm(input: $input) {
         excludedDiskIds
+        guestCredentialId
         isAgentRegistered
         isPaused
       }
@@ -46,6 +47,7 @@ v5.0-v8.0: Patch VM v8.1+: Patch virtual machine Supported in v5.0+ v5.0-v5.3: P
           "excludedDiskIds": [
             "example-string"
           ],
+          "guestCredentialId": "example-string",
           "isAgentRegistered": true,
           "isPaused": true,
           "blackoutWindowResponseInfo": {},

@@ -1,6 +1,6 @@
 # hierarchyObjects
 
-*No description available.*
+Returns the hierarchy objects for the specified IDs. Permission checks are performed against the ViewInventory operation.
 
 ## Arguments
 

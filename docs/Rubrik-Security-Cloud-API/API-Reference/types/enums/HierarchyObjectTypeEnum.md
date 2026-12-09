@@ -8,6 +8,7 @@ Hierarchy object type enum covering all CDM and RSC hierarchy objects.
 |-------|-------------|
 | ACTIVE_DIRECTORY_DOMAIN | Active Directory domain. |
 | ACTIVE_DIRECTORY_DOMAIN_CONTROLLER | Active Directory domain controller. |
+| AGENT_CLOUD_POLICY | Rubrik Agent Cloud policy. |
 | ANTHROPIC_CHILD_ORG | Anthropic child organization. |
 | ANTHROPIC_CHILD_ORG_SETTINGS | Anthropic child organization settings (workload, leaf). |
 | ANTHROPIC_CHILD_ORG_USER | Anthropic child organization user. |

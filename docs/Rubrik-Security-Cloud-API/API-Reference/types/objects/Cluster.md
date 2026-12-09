@@ -154,4 +154,4 @@ A Rubrik CDM Cluster.
 - [CdmRole.cluster](CdmRole.md)
 - [CdmSSOGroup.cluster](CdmSSOGroup.md)
 - [CdmSnapshot.cluster](CdmSnapshot.md)
-- *…and 370 more*
+- *…and 373 more*

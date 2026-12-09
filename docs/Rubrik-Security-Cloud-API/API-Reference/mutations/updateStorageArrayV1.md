@@ -48,10 +48,10 @@ Update a storage array Supported in v9.6+ v9.6: Update the properties of a speci
           "output": {
             "arrayType": "STORAGE_ARRAY_TYPE_DELL_EMC_POWER_STORE",
             "caCerts": "example-string",
+            "certificateRequiredDeadline": "2024-01-01T00:00:00.000Z",
             "hostname": "example-string",
             "id": "example-string",
-            "isIrisdbProtectionEnabled": true,
-            "isSnapshotOffloadingEnabled": true
+            "isIrisdbProtectionEnabled": true
           }
         }
       }

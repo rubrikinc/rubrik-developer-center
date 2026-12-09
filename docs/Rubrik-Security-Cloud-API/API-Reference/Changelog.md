@@ -1,8 +1,8 @@
 # GraphQL Schema Changelog
 
-*Generated on November 26, 2026 at 02:27 AM*
+*Generated on December 09, 2026 at 09:36 PM*
 
-This changelog documents the evolution of the GraphQL schema across 68 versions.
+This changelog documents the evolution of the GraphQL schema across 69 versions.
 
 !!! note "Not every breaking change affects a generally available feature"
     The schema also carries early access and in-development surfaces, which
@@ -13,6 +13,387 @@ This changelog documents the evolution of the GraphQL schema across 68 versions.
 
     The reliable check is whether your own integrations reference the names
     listed. Search this page for the operations you call.
+
+## November 30, 2026
+
+### ⚠️ Breaking Changes
+
+*Requests that worked before may now fail. RSC updates automatically, so check whether your integrations use anything listed here.*
+
+- `ListCidrsForComputeSettingInput` type removed
+- `ListCidrsForComputeSettingReply` type removed
+
+### 🗑️ Removed Deprecated Items
+
+*These items were previously marked `@deprecated` and have now been removed.*
+
+- Field `listCidrsForComputeSetting` (deprecated) was removed from object type `Mutation`
+
+### ⚡ May Require Changes
+
+*Your requests still work. Deprecations and shifted defaults to plan around.*
+
+- Argument after: String added to field `CdmGroupedSnapshot.cdmSnapshots`
+- Argument before: String added to field `CdmGroupedSnapshot.cdmSnapshots`
+- Argument first: Int added to field `CdmGroupedSnapshot.cdmSnapshots`
+- Argument last: Int added to field `CdmGroupedSnapshot.cdmSnapshots`
+- Argument before: String added to field `CdmInventorySubHierarchyRoot.childConnection`
+- Argument last: Int added to field `CdmInventorySubHierarchyRoot.childConnection`
+- Argument before: String added to field `CdmInventorySubHierarchyRoot.descendantConnection`
+- Argument last: Int added to field `CdmInventorySubHierarchyRoot.descendantConnection`
+- Argument before: String added to field `CdmInventorySubHierarchyRoot.topLevelDescendantConnection`
+- Argument last: Int added to field `CdmInventorySubHierarchyRoot.topLevelDescendantConnection`
+- Argument after: String added to field `CdmSnapshotGroupBySummary.cdmSnapshots`
+- Argument before: String added to field `CdmSnapshotGroupBySummary.cdmSnapshots`
+- Argument first: Int added to field `CdmSnapshotGroupBySummary.cdmSnapshots`
+- Argument last: Int added to field `CdmSnapshotGroupBySummary.cdmSnapshots`
+- Argument after: String added to field `Crawl.crawlObjConnection`
+- Argument before: String added to field `Crawl.crawlObjConnection`
+- Argument first: Int added to field `Crawl.crawlObjConnection`
+- Argument last: Int added to field `Crawl.crawlObjConnection`
+- Member OktaPrincipalMetadata was added to `Union` type IdpSpecificMetadata
+- Argument before: String added to field `InventoryRoot.descendantConnection`
+- Argument last: Int added to field `InventoryRoot.descendantConnection`
+- Argument before: String added to field `InventorySubHierarchyRoot.childConnection`
+- Argument last: Int added to field `InventorySubHierarchyRoot.childConnection`
+- Argument before: String added to field `InventorySubHierarchyRoot.descendantConnection`
+- Argument last: Int added to field `InventorySubHierarchyRoot.descendantConnection`
+- Argument before: String added to field `InventorySubHierarchyRoot.topLevelDescendantConnection`
+- Argument last: Int added to field `InventorySubHierarchyRoot.topLevelDescendantConnection`
+- Argument before: String added to field `MssqlDatabase.cdmGroupedSnapshots`
+- Argument last: Int added to field `MssqlDatabase.cdmGroupedSnapshots`
+- Argument before: String added to field `MssqlDatabase.cdmSnapshots`
+- Argument last: Int added to field `MssqlDatabase.cdmSnapshots`
+- Argument before: String added to field `PolarisInventorySubHierarchyRoot.childConnection`
+- Argument last: Int added to field `PolarisInventorySubHierarchyRoot.childConnection`
+- Argument before: String added to field `PolarisInventorySubHierarchyRoot.descendantConnection`
+- Argument last: Int added to field `PolarisInventorySubHierarchyRoot.descendantConnection`
+- Argument before: String added to field `PolarisInventorySubHierarchyRoot.topLevelDescendantConnection`
+- Argument last: Int added to field `PolarisInventorySubHierarchyRoot.topLevelDescendantConnection`
+- Argument after: String added to field `PolarisSnapshotGroupByNew.polarisSnapshotConnection`
+- Argument before: String added to field `PolarisSnapshotGroupByNew.polarisSnapshotConnection`
+- Argument first: Int added to field `PolarisSnapshotGroupByNew.polarisSnapshotConnection`
+- Argument last: Int added to field `PolarisSnapshotGroupByNew.polarisSnapshotConnection`
+- Argument snapshotId: String added to field `Query.allDbParameterGroupsByRegionFromAws`
+- Argument before: String added to field `VolumeGroup.cdmSnapshots`
+- Argument last: Int added to field `VolumeGroup.cdmSnapshots`
+- VsphereNamespace object implements VcfaProjectChildType interface
+
+### ✨ Additions
+
+*Purely additive. Nothing you send today stops working. If you switch exhaustively on an enum, add a default case for newly added values.*
+
+- `INTUNE` enum value added to enum `ActivityEntityType`
+??? note "4 enum values added to enum `ActivityObjectTypeEnum`"
+
+    - `VMWARE_NAMESPACE`
+    - `VMWARE_SUPERVISOR`
+    - `VMWARE_TAG`
+    - `VMWARE_TAG_CATEGORY`
+
+- `ACTOR_STATE_CANDIDATE` enum value added to enum `ActorIdentificationState`
+??? note "7 enum values added to enum `AuditObjectType`"
+
+    - `AD_OBJECT_LOCK_POLICY`
+    - `AGENT_CLOUD_MCP_SERVER`
+    - `VMWARE_HOST`
+    - `VMWARE_NAMESPACE`
+    - `VMWARE_SUPERVISOR`
+    - `VMWARE_TAG`
+    - `VMWARE_TAG_CATEGORY`
+
+- `MANAGE_M365_JOURNAL_MIGRATION` enum value added to enum `AuthorizedOperation`
+- `VIEW_M365_JOURNAL_MIGRATION` enum value added to enum `AuthorizedOperation`
+- `DEGRADED_PRE_REPAIR` enum value added to enum `ClusterDiskStatus`
+- `DEGRADED_REPAIR` enum value added to enum `ClusterDiskStatus`
+??? note "7 enum values added to enum `DataGovObjectType`"
+
+    - `HPE_VME_CLOUD`
+    - `HPE_VME_CLUSTER`
+    - `HPE_VME_GROUP`
+    - `HPE_VME_HOST`
+    - `HPE_VME_MANAGER`
+    - `HPE_VME_ROOT`
+    - `HPE_VME_VIRTUAL_MACHINE`
+
+- `LOG_TASKS_INSTANCE` enum value added to enum `DataViewTypeEnum`
+??? note "4 enum values added to enum `EventObjectType`"
+
+    - `VMWARE_NAMESPACE`
+    - `VMWARE_SUPERVISOR`
+    - `VMWARE_TAG`
+    - `VMWARE_TAG_CATEGORY`
+
+- `FOREST_RECOVERY_STEP_REGISTER_DNS_RECORDS` enum value added to enum `ForestRecoveryStep`
+??? note "5 enum values added to enum `GcpRegion`"
+
+    - `AU`
+    - `CA`
+    - `DE`
+    - `IN`
+    - `IT`
+
+??? note "3 enum values added to enum `HierarchyFilterField`"
+
+    - `K8S_POSTGRES_DB_CLUSTER_DEPLOYMENT_MODEL`
+    - `K8S_POSTGRES_DB_CLUSTER_STATUS`
+    - `MARIADB_INSTANCE_CLUSTER_MODE`
+
+- `AGENT_CLOUD_POLICY` enum value added to enum `HierarchyObjectTypeEnum`
+- `K8S_POSTGRES_DB_CLUSTER_LAST_REFRESH` enum value added to enum `HierarchySortByField`
+- `K8S_POSTGRES_DB_CLUSTER_STATUS` enum value added to enum `HierarchySortByField`
+??? note "8 enum values added to enum `IdentityAlertEventType`"
+
+    - `EVENT_TYPE_INTUNE_ASSIGNMENT_ADD`
+    - `EVENT_TYPE_INTUNE_ASSIGNMENT_CHANGE`
+    - `EVENT_TYPE_INTUNE_ASSIGNMENT_REMOVE`
+    - `EVENT_TYPE_INTUNE_DEVICE_ACTION`
+    - `EVENT_TYPE_INTUNE_OBJECT_ADD`
+    - `EVENT_TYPE_INTUNE_OBJECT_CHANGE`
+    - `EVENT_TYPE_INTUNE_OBJECT_DELETE`
+    - `EVENT_TYPE_INTUNE_OTHER`
+
+- `ACTOR_STATE_CANDIDATE` enum value added to enum `IdentityEventActorIdentificationState`
+- `SANGFOR` enum value added to enum `InventoryCard`
+- `EVENT_ACTION_TYPE_DEVICE_ACTION` enum value added to enum `LambdaEventActionType`
+??? note "8 enum values added to enum `LambdaEventType`"
+
+    - `EVENT_TYPE_INTUNE_ASSIGNMENT_ADD`
+    - `EVENT_TYPE_INTUNE_ASSIGNMENT_CHANGE`
+    - `EVENT_TYPE_INTUNE_ASSIGNMENT_REMOVE`
+    - `EVENT_TYPE_INTUNE_DEVICE_ACTION`
+    - `EVENT_TYPE_INTUNE_OBJECT_ADD`
+    - `EVENT_TYPE_INTUNE_OBJECT_CHANGE`
+    - `EVENT_TYPE_INTUNE_OBJECT_DELETE`
+    - `EVENT_TYPE_INTUNE_OTHER`
+
+- `AGENT_CLOUD_POLICY` enum value added to enum `ManagedObjectType`
+- `RUBRIK_AI` enum value added to enum `NewCaseSource`
+- `MANAGE_M365_JOURNAL_MIGRATION` enum value added to enum `Operation`
+- `VIEW_M365_JOURNAL_MIGRATION` enum value added to enum `Operation`
+- `POLICY_TYPE_OKTA_ITP` enum value added to enum `PolicyType`
+- `GCP_SPANNER_OBJECT_TYPE` enum value added to enum `SlaObjectType`
+- `AGENT_CLOUD_MCP_SERVER` enum value added to enum `UserAuditObjectTypeEnum`
+??? note "3 enum values added to enum `WorkloadLevelHierarchy`"
+
+    - `ATLASSIAN_CONFLUENCE_SPACE`
+    - `ATLASSIAN_JIRA_FIXED_OBJECT`
+    - `ATLASSIAN_JIRA_PROJECT`
+
+??? note "111 types added"
+
+    - `ActiveDirectoryComparisonSnapshotInfo`
+    - `ActiveDirectoryComparisonSnapshotInput`
+    - `ActiveDirectoryDiffObjectSearchField`
+    - `ActiveDirectoryDriftChangeType`
+    - `ActiveDirectoryForestRestoreInfo`
+    - `ActiveDirectorySnapshotComparisonJob`
+    - `ActiveDirectorySnapshotComparisonJobConnection`
+    - `ActiveDirectorySnapshotComparisonJobEdge`
+    - `ActiveDirectorySnapshotComparisonJobSummary`
+    - `ActiveDirectorySnapshotComparisonPhase`
+    - `ActiveDirectorySnapshotDiffObject`
+    - `ActiveDirectorySnapshotDiffObjectConnection`
+    - `ActiveDirectorySnapshotDiffObjectEdge`
+    - `ActiveDirectorySnapshotInfo`
+    - `CloudDirectContainerImage`
+    - `GcpCustomPlacement`
+    - `GcpCustomPlacementInput`
+    - `GcpSpannerDatabaseSpecificSnapshot`
+    - `IntuneObjectDetails`
+    - `IntuneObjectType`
+    - `K8sPostgresDatabase`
+    - `K8sPostgresDatabaseStatus`
+    - `K8sPostgresDbCluster`
+    - `K8sPostgresDbClusterAppMetadata`
+    - `K8sPostgresDbClusterStatus`
+    - `K8sPostgresDeploymentModel`
+    - `K8sPostgresSnapshotType`
+    - `K8sVmStorageMigrationAccessMode`
+    - `K8sVmStorageMigrationConfigInput`
+    - `K8sVmStorageMigrationVolumeMode`
+    - `K8sVmVolumeToStorageClassAccessMode`
+    - `K8sVmVolumeToStorageClassInput`
+    - `K8sVmVolumeToStorageClassVolumeMode`
+    - `MariadbBackupNodePreference`
+    - `MariadbHaClusterInfo`
+    - `MariadbTopologyReplicaInfo`
+    - `OktaApplicationSchema`
+    - `OktaApplicationSchemaConnection`
+    - `OktaApplicationSchemaEdge`
+    - `OktaApplicationSchemaFilter`
+    - `OktaApplicationSchemaFilterType`
+    - `OktaApplicationSchemaParentTypeFilter`
+    - `OktaApplicationSchemaSortByField`
+    - `OktaBehaviorDetection`
+    - `OktaBehaviorDetectionAnomalousEventSettings`
+    - `OktaBehaviorDetectionConnection`
+    - `OktaBehaviorDetectionEdge`
+    - `OktaBehaviorDetectionFilter`
+    - `OktaBehaviorDetectionFilterType`
+    - `OktaBehaviorDetectionIdFilter`
+    - `OktaBehaviorDetectionIdFilterType`
+    - `OktaBehaviorDetectionLocationGranularity`
+    - `OktaBehaviorDetectionLocationSettings`
+    - `OktaBehaviorDetectionSettingsUnion`
+    - `OktaBehaviorDetectionSortByField`
+    - `OktaBehaviorDetectionStatus`
+    - `OktaBehaviorDetectionType`
+    - `OktaBehaviorDetectionVelocitySettings`
+    - `OktaConfigurationRef`
+    - `OktaConfigurationRule`
+    - `OktaConfigurationRules`
+    - `OktaConfigurationRulesInput`
+    - `OktaConfigurationSettings`
+    - `OktaConfigurationSettingsInput`
+    - `OktaDeviceAssurancePolicy`
+    - `OktaDeviceAssurancePolicyCondition`
+    - `OktaDeviceAssurancePolicyConditionConnection`
+    - `OktaDeviceAssurancePolicyConditionEdge`
+    - `OktaDeviceAssurancePolicyConditionListSortByField`
+    - `OktaDeviceAssurancePolicyConnection`
+    - `OktaDeviceAssurancePolicyEdge`
+    - `OktaDeviceAssurancePolicyFilter`
+    - `OktaDeviceAssurancePolicyFilterType`
+    - `OktaDeviceAssurancePolicyIdFilter`
+    - `OktaDeviceAssurancePolicyPolicyRuleIdFilterType`
+    - `OktaDeviceAssurancePolicySortByField`
+    - `OktaGeneralSecuritySetting`
+    - `OktaGeneralSecuritySettingDetailUnion`
+    - `OktaGeneralSecuritySettingType`
+    - `OktaGeneralSecuritySettingsResp`
+    - `OktaGroupSchema`
+    - `OktaGroupSchemaConnection`
+    - `OktaGroupSchemaEdge`
+    - `OktaObjectType`
+    - `OktaPrincipalMetadata`
+    - `OktaSchemaAttribute`
+    - `OktaSchemaAttributeConnection`
+    - `OktaSchemaAttributeEdge`
+    - `OktaSchemaAttributeProfileSource`
+    - `OktaSchemaAttributeProfileSourceConfiguration`
+    - `OktaSchemaAttributeSortByField`
+    - `OktaSchemaAttributeType`
+    - `OktaThreatInsightAction`
+    - `OktaThreatInsightDetail`
+    - `OktaUserSchema`
+    - `OktaUserSchemaConnection`
+    - `OktaUserSchemaEdge`
+    - `OktaUserSchemaFilter`
+    - `OktaUserSchemaFilterType`
+    - `OktaUserSchemaSortByField`
+    - `ProtectedObjectTypeToPauseStatus`
+    - `ProvisionCloudDirectContainerInput`
+    - `ProvisionCloudDirectContainerReply`
+    - `RefOneof`
+    - `SnapshotComparisonJobStatusFilter`
+    - `StartActiveDirectorySnapshotComparisonInput`
+    - `StartActiveDirectorySnapshotComparisonReply`
+    - `StorageArrayCertificateSource`
+    - `ValidateAzureDevOpsRepositoryNameReply`
+    - `ValidateGitHubRepositoryNameReply`
+    - `VcfaProjectChildType`
+
+- `restoreInfo` field added to `ActiveDirectoryForestRestoreStatus`
+- `hasMore` field added to `ActiveDirectoryGpoSettingsData`
+- `offset` field added to `ActiveDirectoryGpoSettingsData`
+- `templateName` field added to `Activity`
+- `intuneObjectDetails` field added to `ActivityAuditorEntityDetails`
+- `protectedObjectTypeToPauseStatus` field added to `AzureNativeResourceGroup`
+- `k8sPostgresDbClusterAppMetadata` field added to `CdmSnapshot`
+- `prefix` field added to `CloudDirectCopyScheduleAssignmentItem`
+- `rscPendingObjectPauseAssignment` field added to `CloudNativeTagRule`
+- `isAppUpgradeRequired` field added to `ConnectionStatus`
+- `customPlacement` input field added to `CreateCloudNativeGcpStorageSettingInput`
+- `actorDomainFid` field added to `CrowdStrikeAlertViolationDetails`
+- `actorIdpType` field added to `CrowdStrikeAlertViolationDetails`
+- `restrictToDaysOfWeek` field added to `DailySnapshotSchedule`
+- `actorDomainFid` field added to `DefenderAlertViolationDetails`
+- `actorIdpType` field added to `DefenderAlertViolationDetails`
+- `slaProtection` field added to `FilesetDetail`
+- `customPlacement` field added to `GcpCloudNativeTarget`
+- `customPlacement` field added to `GcpTargetTemplate`
+- `isArchived` field added to `K8sProtectionSetSummary`
+- `liveMountId` input field added to `K8sVirtualMachineDiskFilter`
+- `shouldMigrateImmediately` input field added to `K8sVmMountParametersInput`
+- `storageMigrationConfig` input field added to `K8sVmMountParametersInput`
+??? note "4 fields added to `K8sVmSnapshotSummary`"
+
+    - `isVmArchived`
+    - `k8SClusterUuid`
+    - `vmId`
+    - `vmNamespaceName`
+
+- `rscPendingObjectPauseAssignment` field added to `LabelRule`
+- `clusterMode` field added to `MariadbInstance`
+- `mariadbHaClusterInfo` field added to `MariadbInstance`
+- `provisionCloudDirectContainer` field added to `Mutation`
+- `startActiveDirectorySnapshotComparison` field added to `Mutation`
+??? note "6 input fields added to `NutanixRestoreFilesConfigInput`"
+
+    - `guestCredentialId`
+    - `guestDescription`
+    - `guestPassword`
+    - `guestUsername`
+    - `shouldSaveCredentials`
+    - `shouldUseNgtPath`
+
+- `guestCredentialId` field added to `NutanixVmDetail`
+- `identityProviderSchema` field added to `OktaIdentityProvider`
+??? note "6 fields added to `OktaTenant`"
+
+    - `latestApplicationSchemaCount`
+    - `latestBehaviorDetectionRuleCount`
+    - `latestDeviceAssurancePolicyCount`
+    - `latestGeneralSecuritySettingTypes`
+    - `latestGroupSchemaCount`
+    - `latestUserSchemaCount`
+
+- `serialNumber` field added to `PhysicalHost`
+- `shouldAllowInPlaceOverwrite` input field added to `PostgresAutomatedRestoreDatabaseDetailsInput`
+- `shouldRestoreDiskSettings` input field added to `ProxmoxVmExportSnapshotJobConfigInput`
+??? note "17 fields added to `Query`"
+
+    - `activeDirectorySnapshotComparisonJobSummary`
+    - `activeDirectorySnapshotComparisonJobs`
+    - `activeDirectorySnapshotDiffJobObjects`
+    - `allActiveDirectoryDcObjectTypes`
+    - `allActiveDirectorySnapshotDiffObjectAttributes`
+    - `oktaApplicationSchemas`
+    - `oktaBehaviorDetections`
+    - `oktaConfigurationRules`
+    - `oktaConfigurationSettings`
+    - `oktaDeviceAssurancePolicies`
+    - `oktaDeviceAssurancePolicyConditions`
+    - `oktaGeneralSecuritySettings`
+    - `oktaGroupSchemas`
+    - `oktaSchemaAttributes`
+    - `oktaUserSchemas`
+    - `validateAzureDevOpsRepositoryName`
+    - `validateGitHubRepositoryName`
+
+- `certificateSource` input field added to `StorageArrayDefinitionInput`
+- `certificateRequiredDeadline` field added to `StorageArrayDetail`
+- `certificateSource` input field added to `StorageArrayV1DefinitionInput`
+- `certificateSource` input field added to `StorageArrayV1UpdateDefinitionInput`
+- `slaProtection` field added to `UpdateVolumeGroupReply`
+- `templateName` field added to `UserAudit`
+- `snapshotConsistencySource` field added to `VsphereSupervisor`
+- Input field `sourceWorkloadId` of type `String` with default value "" was added to input object type `RecoveryTargetFilter`
+- Description Supported in Rubrik CDM version 9.0 and later. Input for batch export snapshots for vSphere. on type BatchExportSnapshotJobConfigV3Input has changed to `Supported` in Rubrik CDM version 9.0 and later. Input for batch export snapshots for vSphere.
+- Description Supported in v9.6+ A Kubernetes-style label selector for entry-point workload filtering. on type CdmLabelSelector has changed to `Supported` in v9.6+ v9.6: A Kubernetes-style label selector for entry-point workload filtering. v9.7: A Kubernetes-style label selector, evaluated against namespace labels.
+- Description Supported in v9.6+ A Kubernetes-style label selector for entry-point workload filtering. on type CdmLabelSelectorInput has changed to `Supported` in v9.6+ v9.6: A Kubernetes-style label selector for entry-point workload filtering. v9.7: A Kubernetes-style label selector, evaluated against namespace labels.
+- Description Supported in v9.6+ A label selector requirement for matching workloads by key, operator, and values. on type CdmLabelSelectorRequirement has changed to `Supported` in v9.6+ v9.6: A label selector requirement for matching workloads by key, operator, and values. v9.7: A label selector requirement on a namespace label.
+- Input field `restrictToDaysOfWeek` of type [DayOfWeek!] was added to input object type `DailySnapshotScheduleInput`
+- Description Supported in Rubrik CDM version 9.0 and later. Input for batch export snapshots for vSphere. on type ExportSnapshotJobConfigForBatchV3Input has changed to `Supported` in Rubrik CDM version 9.0 and later. Input for batch export snapshots for vSphere.
+- Field `GcpCloudAccountProject`.roleId is deprecated
+- Field `GcpProject`.roleId is deprecated
+- Description Supported in v9.6+ A label selector requirement for matching workloads by key, operator, and values. on type LabelSelectorRequirementInput has changed to `Supported` in v9.6+ v9.6: A label selector requirement for matching workloads by key, operator, and values. v9.7: A label selector requirement on a namespace label.
+- Description Rubrik-specific information about snapshots of specific object types. Currently, this is only valid for Azure virtual machine, Azure storage account, AWS EC2, AWS S3, GCP GCE instance, GCP Cloud SQL instance, SaaS, and Okta tenant snapshots. on type PolarisSpecificSnapshot has changed to `Rubrik`-specific information about snapshots of specific object types. Currently, this is only valid for Azure virtual machine, Azure storage account, AWS EC2, AWS S3, GCP GCE instance, GCP Cloud SQL instance, GCP Cloud Spanner database, SaaS, and Okta tenant snapshots.
+- Field `Query`.awsValidatePermissions is deprecated
+- Field `Query`.getCloudAccountsMissingPermissions is deprecated
+- Input field `tprRules` of type [TprRule!] was added to input object type `TprPolicyFilterInput`
+- Description Supported in Rubrik CDM version 9.0 and later. The VMware disk device key and the storage location ID it belongs to. on type VmwareStorageIdWithDeviceKeyV2Input has changed to `Supported` in Rubrik CDM version 9.0 and later. The VMware disk device key and the storage location ID it belongs to.
 
 ## November 16, 2026
 

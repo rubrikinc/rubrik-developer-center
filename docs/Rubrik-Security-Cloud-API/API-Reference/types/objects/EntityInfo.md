@@ -16,6 +16,8 @@ The basic entity Information.
 - [InformixInstance.entityInfo](InformixInstance.md)
 - [IrisdbDatabase.entityInfo](IrisdbDatabase.md)
 - [IrisdbInstance.entityInfo](IrisdbInstance.md)
+- [K8sPostgresDatabase.entityInfo](K8sPostgresDatabase.md)
+- [K8sPostgresDbCluster.entityInfo](K8sPostgresDbCluster.md)
 - KosmosDiscoverableEntityType.entityInfo
 - KosmosHierarchyObjectType.entityInfo
 - KosmosLeafHierarchyObjectType.entityInfo

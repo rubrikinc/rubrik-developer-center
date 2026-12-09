@@ -83,6 +83,7 @@ A generic hierarchy protected objects.
 - [IrisdbInstance](../objects/IrisdbInstance.md)
 - [JiraProject](../objects/JiraProject.md)
 - [K8sNamespace](../objects/K8sNamespace.md)
+- [K8sPostgresDbCluster](../objects/K8sPostgresDbCluster.md)
 - [KubernetesProtectionSet](../objects/KubernetesProtectionSet.md)
 - [KubernetesVirtualMachine](../objects/KubernetesVirtualMachine.md)
 - [LinuxFileset](../objects/LinuxFileset.md)

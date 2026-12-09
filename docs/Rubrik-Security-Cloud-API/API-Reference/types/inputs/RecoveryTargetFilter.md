@@ -7,3 +7,4 @@ Filter on valid organization recovery targets.
 | Field | Type | Description |
 |-------|------|-------------|
 | sourceOrganizationId | String | RSC ID of the source organization. |
+| sourceWorkloadId | String | RSC ID of the source workload being restored. |

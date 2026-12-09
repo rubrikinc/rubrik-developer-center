@@ -13,6 +13,7 @@ Specific info for GCP Target Template.
 | cloudAccount | [CloudAccount](../interfaces/CloudAccount.md)! | Cloud Account information of the GCP target. |
 | cloudNativeLocTemplateType | [CloudNativeLocTemplateType](../enums/CloudNativeLocTemplateType.md)! | Cloud native template type. |
 | cmkInfo | [[GcpCmk](GcpCmk.md)!]! | List of Customer managed key ring and key information for a region. |
+| customPlacement | [GcpCustomPlacement](GcpCustomPlacement.md) | The two regions of a custom dual-region bucket. Unset otherwise. The region field holds the location the pair resolves to. |
 | encryptionType | [TargetEncryptionTypeEnum](../enums/TargetEncryptionTypeEnum.md)! | Encryption type for the GCP location template. |
 | labels | [[TagObject](TagObject.md)!]! | GCP target bucket labels. |
 | region | [GcpRegion](../enums/GcpRegion.md)! | GCP target region. |
