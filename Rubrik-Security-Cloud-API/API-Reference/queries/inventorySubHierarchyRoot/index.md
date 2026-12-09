@@ -4,9 +4,9 @@
 
 ## Arguments
 
-| Argument              | Type                                                                                                                                                      | Description |
-| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| rootEnum *(required)* | [InventorySubHierarchyRootEnum](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/InventorySubHierarchyRootEnum/index.md)! |             |
+| Argument              | Type                                                                                                                                                      | Description                                            |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| rootEnum *(required)* | [InventorySubHierarchyRootEnum](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/InventorySubHierarchyRootEnum/index.md)! | The workload whose inventory hierarchy root to return. |
 
 ## Returns
 

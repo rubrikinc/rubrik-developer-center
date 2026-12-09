@@ -22,6 +22,7 @@ Paginated list of KosmosWorkloadLiveMount objects. Each page of the results incl
 
 - [InformixInstance.liveMounts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/InformixInstance/index.md)
 - [IrisdbInstance.liveMounts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/IrisdbInstance/index.md)
+- [K8sPostgresDbCluster.liveMounts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/K8sPostgresDbCluster/index.md)
 - KosmosSnappableHierarchyObjectType.liveMounts
 - [MariadbInstance.liveMounts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/MariadbInstance/index.md)
 - [MysqldbInstance.liveMounts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/MysqldbInstance/index.md)

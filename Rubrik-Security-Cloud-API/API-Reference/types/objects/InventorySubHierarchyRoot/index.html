@@ -962,7 +962,7 @@
 <tr>
 <td>rootEnum</td>
 <td><a href="../../enums/InventorySubHierarchyRootEnum/">InventorySubHierarchyRootEnum</a>!</td>
-<td></td>
+<td>The workload whose inventory hierarchy this root represents.</td>
 </tr>
 <tr>
 <td>topLevelDescendantConnection</td>
@@ -996,6 +996,18 @@
 </tr>
 <tr>
 <td>childConnection</td>
+<td>last</td>
+<td>Int</td>
+<td>Returns the last n elements from the list.</td>
+</tr>
+<tr>
+<td>childConnection</td>
+<td>before</td>
+<td>String</td>
+<td>An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results.</td>
+</tr>
+<tr>
+<td>childConnection</td>
 <td>sortBy</td>
 <td><a href="../../enums/HierarchySortByField/">HierarchySortByField</a></td>
 <td>Sort hierarchy objects according to the hierarchy field.</td>
@@ -1038,6 +1050,18 @@
 </tr>
 <tr>
 <td>descendantConnection</td>
+<td>last</td>
+<td>Int</td>
+<td>Returns the last n elements from the list.</td>
+</tr>
+<tr>
+<td>descendantConnection</td>
+<td>before</td>
+<td>String</td>
+<td>An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results.</td>
+</tr>
+<tr>
+<td>descendantConnection</td>
 <td>sortBy</td>
 <td><a href="../../enums/HierarchySortByField/">HierarchySortByField</a></td>
 <td>Sort hierarchy objects according to the hierarchy field.</td>
@@ -1077,6 +1101,18 @@
 <td>after</td>
 <td>String</td>
 <td>An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results.</td>
+</tr>
+<tr>
+<td>topLevelDescendantConnection</td>
+<td>last</td>
+<td>Int</td>
+<td>Returns the last n elements from the list.</td>
+</tr>
+<tr>
+<td>topLevelDescendantConnection</td>
+<td>before</td>
+<td>String</td>
+<td>An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results.</td>
 </tr>
 <tr>
 <td>topLevelDescendantConnection</td>

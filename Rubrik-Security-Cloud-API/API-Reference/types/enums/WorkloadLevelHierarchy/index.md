@@ -11,6 +11,9 @@
 | ANTHROPIC_ORG_LOCAL_SESSIONS         | Claude local sessions of an Anthropic org.    |
 | ANTHROPIC_ORG_SETTINGS               | Anthropic org settings.                       |
 | ANTHROPIC_USER_CLAUDE_CHAT           | Anthropic user Claude chat.                   |
+| ATLASSIAN_CONFLUENCE_SPACE           | Atlassian Confluence space.                   |
+| ATLASSIAN_JIRA_FIXED_OBJECT          | Atlassian Jira fixed object.                  |
+| ATLASSIAN_JIRA_PROJECT               | Atlassian Jira project.                       |
 | AUTH0_TENANT                         | Auth0 tenant.                                 |
 | AWS_NATIVE_CONFIG                    | AWS Native Config.                            |
 | AWS_NATIVE_DYNAMODB_TABLE            | AWS native DynamoDB table.                    |

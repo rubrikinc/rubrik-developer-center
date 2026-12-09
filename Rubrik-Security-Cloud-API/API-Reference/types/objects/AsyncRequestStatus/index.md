@@ -260,6 +260,8 @@ Supported in v5.0+
 
 **Referenced by**
 
+- [ActiveDirectoryComparisonSnapshotInfo.downloadStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/ActiveDirectoryComparisonSnapshotInfo/index.md)
+- [ActiveDirectoryComparisonSnapshotInfo.onDemandStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/ActiveDirectoryComparisonSnapshotInfo/index.md)
 - [ActiveDirectoryForestRestoreStatus.status](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/ActiveDirectoryForestRestoreStatus/index.md)
 - [AddDb2InstanceReply.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/AddDb2InstanceReply/index.md)
 - [AddManagedVolumeReply.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/AddManagedVolumeReply/index.md)
@@ -288,6 +290,4 @@ Supported in v5.0+
 - [PatchMysqldbInstanceResponse.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/PatchMysqldbInstanceResponse/index.md)
 - [PatchPostgresDbClusterResponse.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/PatchPostgresDbClusterResponse/index.md)
 - [PatchSapHanaSystemReply.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/PatchSapHanaSystemReply/index.md)
-- [PitRestoreMysqldbInstanceResponse.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/PitRestoreMysqldbInstanceResponse/index.md)
-- [PitRestorePostgresDbClusterResponse.asyncRequestStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/PitRestorePostgresDbClusterResponse/index.md)
-- *…and 6 more*
+- *…and 8 more*

@@ -15,4 +15,3 @@ Cluster interface CIDR map.
 **Referenced by**
 
 - [AwsComputeSettings.clusterInterfaceCidrs](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/AwsComputeSettings/index.md)
-- [ListCidrsForComputeSettingReply.clusterInterfaceCidrs](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/ListCidrsForComputeSettingReply/index.md)

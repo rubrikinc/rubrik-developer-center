@@ -1,6 +1,6 @@
 # Unions
 
-38 types.
+40 types.
 
 [AccessMethodDetailsType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/AccessMethodDetailsType/index.md)\
 [ActionTypes](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/ActionTypes/index.md)\
@@ -24,6 +24,8 @@
 [MonthlyDaySpecification](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/MonthlyDaySpecification/index.md)\
 [NestedFilterConfig](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/NestedFilterConfig/index.md)\
 [NfAnomalyResultGroupByInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/NfAnomalyResultGroupByInfo/index.md)\
+[OktaBehaviorDetectionSettingsUnion](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/OktaBehaviorDetectionSettingsUnion/index.md)\
+[OktaGeneralSecuritySettingDetailUnion](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/OktaGeneralSecuritySettingDetailUnion/index.md)\
 [OnPremAdPrincipalTypeSpecificMetadata](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/OnPremAdPrincipalTypeSpecificMetadata/index.md)\
 [PcrImagePullDetails](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/PcrImagePullDetails/index.md)\
 [PolarisSnapshotGroupByInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/unions/PolarisSnapshotGroupByInfo/index.md)\

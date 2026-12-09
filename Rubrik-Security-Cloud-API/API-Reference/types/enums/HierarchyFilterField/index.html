@@ -1967,6 +1967,14 @@
 <td>Filter according to the Kubernetes namespace IDs.</td>
 </tr>
 <tr>
+<td>K8S_POSTGRES_DB_CLUSTER_DEPLOYMENT_MODEL</td>
+<td>Filter Kubernetes PostgreSQL database clusters by deployment model. Pass one or more of STANDALONE and CNPG.</td>
+</tr>
+<tr>
+<td>K8S_POSTGRES_DB_CLUSTER_STATUS</td>
+<td>Filter Kubernetes PostgreSQL database clusters by status. Pass one or more of OK, WARNING, ERROR and UNKNOWN. A cluster with no reported status matches OK, and one with an unrecognized status matches UNKNOWN.</td>
+</tr>
+<tr>
 <td>K8S_PS_CREATION_TYPE</td>
 <td>Filter ProtectionSet objects based on the creation type.</td>
 </tr>
@@ -2049,6 +2057,10 @@
 <tr>
 <td>MARIADB_HOST_CONNECTION_STATUS</td>
 <td>Filter MariaDB instances by their host connection status.</td>
+</tr>
+<tr>
+<td>MARIADB_INSTANCE_CLUSTER_MODE</td>
+<td>Filter MariaDB instances by cluster mode. Pass texts = ["HA"] to keep only high-availability instances, or ["STANDALONE"] to keep only single-instance ones. Any instance that is not high-availability is treated as STANDALONE.</td>
 </tr>
 <tr>
 <td>MARIADB_INSTANCE_ID</td>

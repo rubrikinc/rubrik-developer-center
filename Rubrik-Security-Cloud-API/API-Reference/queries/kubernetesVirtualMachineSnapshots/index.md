@@ -41,8 +41,12 @@ query KubernetesVirtualMachineSnapshots($input: KubernetesVirtualMachineSnapshot
       "total": 0,
       "data": [
         {
+          "isVmArchived": true,
+          "k8SClusterUuid": "example-string",
           "metadata": "example-string",
-          "name": "example-string"
+          "name": "example-string",
+          "vmId": "example-string",
+          "vmNamespaceName": "example-string"
         }
       ]
     }

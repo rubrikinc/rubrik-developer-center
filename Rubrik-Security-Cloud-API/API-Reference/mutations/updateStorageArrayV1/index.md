@@ -42,10 +42,10 @@ mutation UpdateStorageArrayV1($input: UpdateStorageArrayV1Input!) {
       "output": {
         "arrayType": "STORAGE_ARRAY_TYPE_DELL_EMC_POWER_STORE",
         "caCerts": "example-string",
+        "certificateRequiredDeadline": "2024-01-01T00:00:00.000Z",
         "hostname": "example-string",
         "id": "example-string",
-        "isIrisdbProtectionEnabled": true,
-        "isSnapshotOffloadingEnabled": true
+        "isIrisdbProtectionEnabled": true
       }
     }
   }

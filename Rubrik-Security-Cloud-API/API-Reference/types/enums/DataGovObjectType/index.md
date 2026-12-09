@@ -33,6 +33,13 @@ Represents object types.
 | FUSION_COMPUTE_VRM                   | Represents the FusionCompute VRM.                                                                                                  |
 | GCP_NATIVE_DISK                      | Represents the native GCP disk.                                                                                                    |
 | GCP_NATIVE_GCE_INSTANCE              | Represents the GCP Native GCE Instance.                                                                                            |
+| HPE_VME_CLOUD                        | Represents the HPE Virtual Machine Essentials cloud.                                                                               |
+| HPE_VME_CLUSTER                      | Represents the HPE Virtual Machine Essentials cluster.                                                                             |
+| HPE_VME_GROUP                        | Represents the HPE Virtual Machine Essentials group.                                                                               |
+| HPE_VME_HOST                         | Represents the HPE Virtual Machine Essentials host.                                                                                |
+| HPE_VME_MANAGER                      | Represents the HPE Virtual Machine Essentials manager.                                                                             |
+| HPE_VME_ROOT                         | Represents the HPE Virtual Machine Essentials root.                                                                                |
+| HPE_VME_VIRTUAL_MACHINE              | Represents the HPE Virtual Machine Essentials virtual machine.                                                                     |
 | HYPERV_CLUSTER                       | Represents the Hyper-V cluster.                                                                                                    |
 | HYPERV_ROOT                          | Represents Hyper-V root.                                                                                                           |
 | HYPERV_SCVMM                         | Represents the HyperV SCVMM.                                                                                                       |

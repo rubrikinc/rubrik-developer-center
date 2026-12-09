@@ -4,12 +4,13 @@ Connection status details of a SaaS organization.
 
 ## Fields
 
-| Field          | Type                                                                                                                                    | Description                                               |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| expirationTime | [DateTime](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/scalars/DateTime/index.md)                        | The date and time the connection expires.                 |
-| lastUpdated    | [DateTime](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/scalars/DateTime/index.md)                        | The date and time the connection status was last updated. |
-| orgId          | [UUID](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/scalars/UUID/index.md)!                               | ID of the Saas App organization.                          |
-| status         | [SaasConnectionStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SaasConnectionStatus/index.md)! | The status of the connection.                             |
+| Field                | Type                                                                                                                                    | Description                                                                                      |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| expirationTime       | [DateTime](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/scalars/DateTime/index.md)                        | The date and time the connection expires.                                                        |
+| isAppUpgradeRequired | Boolean!                                                                                                                                | Whether the organization must install the current Rubrik app and re-authorize to stay connected. |
+| lastUpdated          | [DateTime](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/scalars/DateTime/index.md)                        | The date and time the connection status was last updated.                                        |
+| orgId                | [UUID](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/scalars/UUID/index.md)!                               | ID of the Saas App organization.                                                                 |
+| status               | [SaasConnectionStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SaasConnectionStatus/index.md)! | The status of the connection.                                                                    |
 
 ## Used By
 

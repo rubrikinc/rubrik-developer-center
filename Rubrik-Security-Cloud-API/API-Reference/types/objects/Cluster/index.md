@@ -154,4 +154,4 @@ A Rubrik CDM Cluster.
 - [CdmRole.cluster](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/CdmRole/index.md)
 - [CdmSSOGroup.cluster](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/CdmSSOGroup/index.md)
 - [CdmSnapshot.cluster](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/CdmSnapshot/index.md)
-- *…and 370 more*
+- *…and 373 more*

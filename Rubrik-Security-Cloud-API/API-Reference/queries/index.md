@@ -17,6 +17,9 @@
 [activeDirectoryForests](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectoryForests/index.md)\
 [activeDirectoryObjectDiff](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectoryObjectDiff/index.md)\
 [activeDirectorySearchSnapshots](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectorySearchSnapshots/index.md)\
+[activeDirectorySnapshotComparisonJobSummary](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectorySnapshotComparisonJobSummary/index.md)\
+[activeDirectorySnapshotComparisonJobs](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectorySnapshotComparisonJobs/index.md)\
+[activeDirectorySnapshotDiffJobObjects](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectorySnapshotDiffJobObjects/index.md)\
 [activeDirectorySnapshotSearch](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activeDirectorySnapshotSearch/index.md)\
 [activities](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activities/index.md)\
 [activitySeries](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/activitySeries/index.md)\
@@ -36,6 +39,8 @@
 [allAccountOwners](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allAccountOwners/index.md)\
 [allAccountProducts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allAccountProducts/index.md)\
 [allAccountsWithExocomputeMappings](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allAccountsWithExocomputeMappings/index.md)\
+[allActiveDirectoryDcObjectTypes](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allActiveDirectoryDcObjectTypes/index.md)\
+[allActiveDirectorySnapshotDiffObjectAttributes](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allActiveDirectorySnapshotDiffObjectAttributes/index.md)\
 [allAgentCloudPolicyCategories](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allAgentCloudPolicyCategories/index.md)\
 [allAgentCloudPolicyDrafts](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allAgentCloudPolicyDrafts/index.md)\
 [allAgentDeploymentSettings](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/allAgentDeploymentSettings/index.md)\
@@ -979,9 +984,19 @@
 [objectTagKeys](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/objectTagKeys/index.md)\
 [objectTagValues](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/objectTagValues/index.md)\
 [objectTypeAccessSummary](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/objectTypeAccessSummary/index.md)\
+[oktaApplicationSchemas](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaApplicationSchemas/index.md)\
 [oktaAuthenticators](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaAuthenticators/index.md)\
+[oktaBehaviorDetections](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaBehaviorDetections/index.md)\
+[oktaConfigurationRules](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaConfigurationRules/index.md)\
+[oktaConfigurationSettings](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaConfigurationSettings/index.md)\
+[oktaDeviceAssurancePolicies](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaDeviceAssurancePolicies/index.md)\
+[oktaDeviceAssurancePolicyConditions](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaDeviceAssurancePolicyConditions/index.md)\
+[oktaGeneralSecuritySettings](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaGeneralSecuritySettings/index.md)\
+[oktaGroupSchemas](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaGroupSchemas/index.md)\
 [oktaIdentityProviders](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaIdentityProviders/index.md)\
 [oktaIdpRoutingRules](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaIdpRoutingRules/index.md)\
+[oktaSchemaAttributes](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaSchemaAttributes/index.md)\
+[oktaUserSchemas](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oktaUserSchemas/index.md)\
 [oldestSnapshotForCloudDirectObject](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oldestSnapshotForCloudDirectObject/index.md)\
 [oracleAcoExampleDownloadLink](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oracleAcoExampleDownloadLink/index.md)\
 [oracleAcoParameters](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/oracleAcoParameters/index.md)\
@@ -1347,6 +1362,7 @@
 [validateAwsNativeRdsInstanceNameForExport](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateAwsNativeRdsInstanceNameForExport/index.md)\
 [validateAzureCloudAccountExocomputeConfigurations](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateAzureCloudAccountExocomputeConfigurations/index.md)\
 [validateAzureDevOpsProjectName](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateAzureDevOpsProjectName/index.md)\
+[validateAzureDevOpsRepositoryName](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateAzureDevOpsRepositoryName/index.md)\
 [validateAzureNativeSqlDatabaseDbNameForExport](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateAzureNativeSqlDatabaseDbNameForExport/index.md)\
 [validateAzureNativeSqlManagedInstanceDbNameForExport](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateAzureNativeSqlManagedInstanceDbNameForExport/index.md)\
 [validateBackupLocationUsableForAzureDevOps](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateBackupLocationUsableForAzureDevOps/index.md)\
@@ -1356,6 +1372,7 @@
 [validateCreateAwsClusterInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateCreateAwsClusterInput/index.md)\
 [validateCreateAzureClusterInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateCreateAzureClusterInput/index.md)\
 [validateGcpPcrServiceAccount](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateGcpPcrServiceAccount/index.md)\
+[validateGitHubRepositoryName](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateGitHubRepositoryName/index.md)\
 [validateIocEntry](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateIocEntry/index.md)\
 [validateKmsConnection](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateKmsConnection/index.md)\
 [validateOrgName](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/queries/validateOrgName/index.md)\

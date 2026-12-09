@@ -39,7 +39,8 @@ query CloudNativeLabelRules($objectType: CloudNativeLabelObjectType!) {
           "hasPermissionToModify": true,
           "id": "example-string",
           "name": "example-string",
-          "objectType": "ACTIVE_DIRECTORY_DOMAIN"
+          "objectType": "ACTIVE_DIRECTORY_DOMAIN",
+          "rscPendingObjectPauseAssignment": "NO_PENDING_PAUSE_ASSIGNMENT"
         }
       ]
     }

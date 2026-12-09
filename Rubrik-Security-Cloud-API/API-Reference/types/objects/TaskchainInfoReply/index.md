@@ -21,6 +21,7 @@ Taskchain info reply.
 
 **Referenced by**
 
+- [ActiveDirectorySnapshotComparisonJob.taskChainInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/ActiveDirectorySnapshotComparisonJob/index.md)
 - [AdForestRestorePromoteHostChildJobStatus.adHocTaskchainInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/AdForestRestorePromoteHostChildJobStatus/index.md)
 - [AdForestRestorePromoteHostChildJobStatus.taskchainInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/AdForestRestorePromoteHostChildJobStatus/index.md)
 - [ForestRestoreJobStatus.adHocTaskchainInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/ForestRestoreJobStatus/index.md)

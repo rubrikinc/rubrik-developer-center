@@ -1537,6 +1537,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#gcpcloudaccountproject" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GcpCloudAccountProject
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#gcpcloudsqlinstance" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1574,6 +1585,17 @@
     <span class="md-ellipsis">
       
         GcpNativeGceInstance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gcpproject" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GcpProject
       
     </span>
   </a>
@@ -4016,6 +4038,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#gcpcloudaccountproject" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GcpCloudAccountProject
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#gcpcloudsqlinstance" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4053,6 +4086,17 @@
     <span class="md-ellipsis">
       
         GcpNativeGceInstance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gcpproject" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GcpProject
       
     </span>
   </a>
@@ -4793,8 +4837,8 @@
 <h1 id="graphql-api-deprecations">GraphQL API Deprecations</h1>
 <p>This document lists all deprecated fields, queries, mutations, and enum values in the Rubrik Security Cloud GraphQL API.</p>
 <h2 id="deprecated-fields">Deprecated Fields</h2>
-<p><em>Extracted from schema: 20261116.graphql</em></p>
-<p><strong>Total deprecated items: 367</strong></p>
+<p><em>Extracted from schema: 20261130.graphql</em></p>
+<p><strong>Total deprecated items: 370</strong></p>
 <h3 id="deprecated-query-fields">Deprecated Query Fields</h3>
 <ul>
 <li><strong><code>accountId</code></strong>: This endpoint is deprecated.</li>
@@ -4809,8 +4853,10 @@
 <li><strong><code>allUsersOnAccountConnection</code></strong>: Use usersInCurrentAndDescendantOrganization instead.</li>
 <li><strong><code>allVmRecoveryJobsInfo</code></strong>: Deprecated: API is not supported anymore. Use allWorkloadsRecoveryInfo instead.</li>
 <li><strong><code>allWebhooks</code></strong>: Use allWebhooksV2 instead.</li>
+<li><strong><code>awsValidatePermissions</code></strong>: Use validatePermissions instead.</li>
 <li><strong><code>azureExocomputeNetworkSetupTemplate</code></strong>: Azure networking resources creation for Exocompute using ARM template will not be supported.</li>
 <li><strong><code>failoverClusterTopLevelDescendants</code></strong>: No more users of failoverClusterTopLevelDescendants.</li>
+<li><strong><code>getCloudAccountsMissingPermissions</code></strong>: Use validatePermissions instead.</li>
 <li><strong><code>getKorgTaskchainStatus</code></strong>: Use <code>taskchain</code> field instead.</li>
 <li><strong><code>getPermissions</code></strong>: Use allEffectiveRbacPermissions instead.</li>
 </ul>
@@ -4834,7 +4880,6 @@
 <li><strong><code>gcpCloudAccountAddManualAuthProject</code></strong>: Use addGcpCloudAccountManualAuthProject instead.</li>
 <li><strong><code>gcpCloudAccountAddProjects</code></strong>: Use addGcpCloudAccountProjectsAsync instead.</li>
 <li><strong><code>gcpCloudAccountUpgradeProjects</code></strong>: Use updateGcpCloudAccountProjectsAsync instead.</li>
-<li><strong><code>listCidrsForComputeSetting</code></strong>: This endpoint is no longer maintained and will be removed.</li>
 <li><strong><code>recoverCloudDirectPath</code></strong>: Not in use. Use recoverCloudDirectMultiPaths instead.</li>
 <li><strong><code>restoreO365Mailbox</code></strong>: Use restoreO365MailboxV2 instead.</li>
 <li><strong><code>seedInitialPolicies</code></strong>: Use seedEnabledPolicies instead.</li>
@@ -5131,6 +5176,10 @@
 <ul>
 <li><strong><code>attributesSummary</code></strong>: No longer populated or consumed by any caller.</li>
 </ul>
+<h4 id="gcpcloudaccountproject">GcpCloudAccountProject</h4>
+<ul>
+<li><strong><code>roleId</code></strong>: Use GcpCloudAccountFeatureDetail.RoleId instead.</li>
+</ul>
 <h4 id="gcpcloudsqlinstance">GcpCloudSqlInstance</h4>
 <ul>
 <li><strong><code>gcpNativeProjectDetails</code></strong>: Deprecated, use gcpProjectDetails instead.</li>
@@ -5148,6 +5197,10 @@
 <ul>
 <li><strong><code>gcpNativeProject</code></strong>: Deprecated, use <code>gcpProject</code> instead.</li>
 <li><strong><code>gcpNativeProjectDetails</code></strong>: Deprecated, use gcpProjectDetails instead.</li>
+</ul>
+<h4 id="gcpproject">GcpProject</h4>
+<ul>
+<li><strong><code>roleId</code></strong>: Use GcpCloudAccountFeatureDetail.RoleId instead.</li>
 </ul>
 <h4 id="getexotaskimagebundlereply">GetExotaskImageBundleReply</h4>
 <ul>

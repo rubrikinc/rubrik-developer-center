@@ -1,6 +1,6 @@
 # K8sClusterDescendant
 
-*No description available.*
+A descendant of a Kubernetes cluster.
 
 ## Fields
 

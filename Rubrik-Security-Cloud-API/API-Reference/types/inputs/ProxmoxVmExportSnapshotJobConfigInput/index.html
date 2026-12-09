@@ -948,6 +948,11 @@
 <td>Specifies whether the virtual machine should be powered on after export. The default value is false.</td>
 </tr>
 <tr>
+<td>shouldRestoreDiskSettings</td>
+<td>Boolean</td>
+<td>Restore each disk's settings (discard, SSD emulation, IO thread, cache, I/O limits, serial number, WWN and similar) from the snapshot. Settings the target cannot accept are skipped with a warning event. Default is false.</td>
+</tr>
+<tr>
 <td>snapshotId</td>
 <td><a href="../../scalars/UUID/">UUID</a>!</td>
 <td>Required. Supported in v9.5+ The ID of the snapshot to export.</td>

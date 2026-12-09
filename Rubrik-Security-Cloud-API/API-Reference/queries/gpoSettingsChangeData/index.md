@@ -43,6 +43,8 @@ query GpoSettingsChangeData($input: GpoSettingsChangeDataReq!) {
         "data": "example-string",
         "domainSid": "example-string",
         "gpoId": "example-string",
+        "hasMore": true,
+        "offset": 0,
         "snapshotId": "example-string"
       },
       "labelPaths": [

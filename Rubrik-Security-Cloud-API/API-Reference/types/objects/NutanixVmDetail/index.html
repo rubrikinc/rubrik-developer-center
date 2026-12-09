@@ -949,6 +949,11 @@
 <td>Required. Supported in v5.0+ A list of virtual disk IDs to exclude from the backup for this virtual machine.</td>
 </tr>
 <tr>
+<td>guestCredentialId</td>
+<td>String</td>
+<td>The ID of the guest OS credential last used to recover files into this virtual machine with Nutanix Guest Tools. Returned only when the caller can view that credential, which requires the <code>ViewGuestCredentials</code> privilege in the credential's organization.</td>
+</tr>
+<tr>
 <td>isAgentRegistered</td>
 <td>Boolean!</td>
 <td>Required. Supported in v5.0+ Returns whether the Rubrik connector is installed and service is registered.</td>

@@ -980,6 +980,11 @@
 <td>Rubrik cluster where this object originated.</td>
 </tr>
 <tr>
+<td>clusterMode</td>
+<td><a href="../../enums/KosmosClusterMode/">KosmosClusterMode</a>!</td>
+<td>Whether this is a standalone or HA MariaDB instance.</td>
+</tr>
+<tr>
 <td>configuredSlaDomain</td>
 <td><a href="../../interfaces/SlaDomain/">SlaDomain</a>!</td>
 <td>SLA Domain configured for the hierarchy object.</td>
@@ -1058,6 +1063,11 @@
 <td>logicalPath</td>
 <td>[<a href="../PathNode/">PathNode</a>!]!</td>
 <td>Sequential list of the logical ancestors of this object.</td>
+</tr>
+<tr>
+<td>mariadbHaClusterInfo</td>
+<td><a href="../MariadbHaClusterInfo/">MariadbHaClusterInfo</a></td>
+<td>HA cluster configuration and replica topology for this instance. Null for standalone instances.</td>
 </tr>
 <tr>
 <td>metadata</td>
@@ -1543,7 +1553,7 @@
 <td>snapshotGroupByConnection</td>
 <td>after</td>
 <td>String</td>
-<td>Returns the elements in the list that occur after the specified cursor.</td>
+<td>An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results.</td>
 </tr>
 <tr>
 <td>snapshotGroupByConnection</td>
@@ -1555,7 +1565,7 @@
 <td>snapshotGroupByConnection</td>
 <td>before</td>
 <td>String</td>
-<td>Returns the elements in the list that occur before the specified cursor.</td>
+<td>An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results.</td>
 </tr>
 <tr>
 <td>snapshotGroupByConnection</td>
@@ -1591,7 +1601,7 @@
 <td>snapshotGroupBySummary</td>
 <td>after</td>
 <td>String</td>
-<td>Returns the elements in the list that occur after the specified cursor.</td>
+<td>An opaque cursor returned from a previous query's endCursor field. Pass this value verbatim to retrieve the next page of results.</td>
 </tr>
 <tr>
 <td>snapshotGroupBySummary</td>
@@ -1603,7 +1613,7 @@
 <td>snapshotGroupBySummary</td>
 <td>before</td>
 <td>String</td>
-<td>Returns the elements in the list that occur before the specified cursor.</td>
+<td>An opaque cursor returned from a previous query's startCursor field. Pass this value verbatim to retrieve the previous page of results.</td>
 </tr>
 <tr>
 <td>snapshotGroupBySummary</td>

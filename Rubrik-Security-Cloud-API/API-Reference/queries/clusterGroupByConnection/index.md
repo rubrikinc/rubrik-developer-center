@@ -1,6 +1,6 @@
 # clusterGroupByConnection
 
-*No description available.*
+Get a paginated list of groups for clusters, grouped by the specified field.
 
 ## Arguments
 

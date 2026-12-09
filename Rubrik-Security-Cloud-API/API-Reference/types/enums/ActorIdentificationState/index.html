@@ -927,6 +927,10 @@
 </thead>
 <tbody>
 <tr>
+<td>ACTOR_STATE_CANDIDATE</td>
+<td>Actor is one of several who may have made the change: the audit log recorded that they updated the object in the window but carries no value that would confirm which update was this one. Never the actor of record; a recovery decision scoped to an actor does not reach a change the actor is only a candidate for.</td>
+</tr>
+<tr>
 <td>ACTOR_STATE_IDENTIFIED</td>
 <td>Actor has been successfully identified.</td>
 </tr>

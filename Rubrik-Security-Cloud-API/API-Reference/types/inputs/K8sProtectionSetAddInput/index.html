@@ -960,7 +960,7 @@
 <tr>
 <td>labelSelector</td>
 <td><a href="../CdmLabelSelectorInput/">CdmLabelSelectorInput</a></td>
-<td>Supported in v9.6+ Label selector for entry-point workload filtering. Only valid when rsType is "application".</td>
+<td>Supported in v9.6+ v9.6: Label selector for entry-point workload filtering. Only valid when rsType is "application". v9.7: Namespace label selector. Namespaces whose labels match are included, in addition to namespaceIncludePatterns. Only valid when rsType is "application".</td>
 </tr>
 <tr>
 <td>name</td>
@@ -975,7 +975,7 @@
 <tr>
 <td>namespaceIncludePatterns</td>
 <td>[String!]</td>
-<td>Supported in v9.6+ Namespace names to include. Required when rsType is "application". Use ["*"] for wildcard or ["regex:^..."] for patterns.</td>
+<td>Supported in v9.6+ v9.6: Namespace names to include. Required when rsType is "application". Use ["<em>"] for wildcard or ["regex:^..."] for patterns. v9.7: Namespace names or patterns to include. At least one of namespaceIncludePatterns or labelSelector is required when rsType is "application". Use ["</em>"] for wildcard or ["regex:^..."] for patterns.</td>
 </tr>
 <tr>
 <td>rsType</td>

@@ -1,6 +1,6 @@
 # mutateRole
 
-Creates a role if `roleId` is not provided; otherwise updates the existing role.
+If roleId is not provided, a new role is created. If roleId is provided, the role's permissions are updated by the list in the request: permissions not included are removed. To change a role, first retrieve its current permissions, modify them, and send the complete list. A role is either object-scoped (permissions) or tag-scoped (tagPermissions), never both. The permissions that can be assigned to custom roles can change over time. Permissions that are deprecated, or reserved for Rubrik's internal use, can't be assigned to custom roles.
 
 ## Arguments
 

@@ -928,7 +928,7 @@
 
 <h1 id="vspherenamespace">VsphereNamespace</h1>
 <p>A vSphere Namespace.</p>
-<p><strong>Implements:</strong> <a href="../../interfaces/CdmHierarchyObject/">CdmHierarchyObject</a>, <a href="../../interfaces/HierarchyObject/">HierarchyObject</a>, <a href="../../interfaces/VsphereVcenterDescendantType/">VsphereVcenterDescendantType</a>, <a href="../../interfaces/VsphereSupervisorDescendantType/">VsphereSupervisorDescendantType</a>, <a href="../../interfaces/VsphereVcenterSupervisorChildType/">VsphereVcenterSupervisorChildType</a>, <a href="../../interfaces/VsphereSupervisorChildType/">VsphereSupervisorChildType</a></p>
+<p><strong>Implements:</strong> <a href="../../interfaces/CdmHierarchyObject/">CdmHierarchyObject</a>, <a href="../../interfaces/HierarchyObject/">HierarchyObject</a>, <a href="../../interfaces/VsphereVcenterDescendantType/">VsphereVcenterDescendantType</a>, <a href="../../interfaces/VsphereSupervisorDescendantType/">VsphereSupervisorDescendantType</a>, <a href="../../interfaces/VsphereVcenterSupervisorChildType/">VsphereVcenterSupervisorChildType</a>, <a href="../../interfaces/VsphereSupervisorChildType/">VsphereSupervisorChildType</a>, <a href="../../interfaces/VcfaProjectChildType/">VcfaProjectChildType</a></p>
 <h2 id="fields">Fields</h2>
 <table>
 <thead>
@@ -1093,6 +1093,11 @@
 <td>snapshotConsistencyMandate</td>
 <td><a href="../../enums/ConsistencyLevelEnum/">ConsistencyLevelEnum</a>!</td>
 <td>Consistency level mandated for snapshots under this Namespace.</td>
+</tr>
+<tr>
+<td>snapshotConsistencySource</td>
+<td>String</td>
+<td>ID of the object from which the snapshot consistency mandate is inherited.</td>
 </tr>
 <tr>
 <td>snapshotDistribution</td>

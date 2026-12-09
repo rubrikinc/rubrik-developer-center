@@ -1,6 +1,6 @@
 # Input Types
 
-2816 types.
+2835 types.
 
 [AccessFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/AccessFilter/index.md)\
 [AcknowledgeActiveDirectoryForestRestoreFailedHealthChecksInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/AcknowledgeActiveDirectoryForestRestoreFailedHealthChecksInput/index.md)\
@@ -12,6 +12,7 @@
 [ActivateDataTypeInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActivateDataTypeInput/index.md)\
 [ActivateDocumentAttributeInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActivateDocumentAttributeInput/index.md)\
 [ActiveDirectoryAsyncRequestStatusInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActiveDirectoryAsyncRequestStatusInput/index.md)\
+[ActiveDirectoryComparisonSnapshotInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActiveDirectoryComparisonSnapshotInput/index.md)\
 [ActiveDirectoryContainerRestoreOptionsInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActiveDirectoryContainerRestoreOptionsInput/index.md)\
 [ActiveDirectoryDownloadFilesJobConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActiveDirectoryDownloadFilesJobConfigInput/index.md)\
 [ActiveDirectoryForestRecoveryJobConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ActiveDirectoryForestRecoveryJobConfigInput/index.md)\
@@ -1159,6 +1160,7 @@
 [GcpCloudSqlInstanceFilters](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpCloudSqlInstanceFilters/index.md)\
 [GcpCloudSqlInstanceNameOrIdSubstringFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpCloudSqlInstanceNameOrIdSubstringFilter/index.md)\
 [GcpCmkInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpCmkInput/index.md)\
+[GcpCustomPlacementInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpCustomPlacementInput/index.md)\
 [GcpEsConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpEsConfigInput/index.md)\
 [GcpGetExocomputeConfigsReq](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpGetExocomputeConfigsReq/index.md)\
 [GcpGetResourceSetupTemplateReq](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/GcpGetResourceSetupTemplateReq/index.md)\
@@ -1469,6 +1471,8 @@
 [K8sVMExportParametersInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/K8sVMExportParametersInput/index.md)\
 [K8sVirtualMachineDiskFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/K8sVirtualMachineDiskFilter/index.md)\
 [K8sVmMountParametersInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/K8sVmMountParametersInput/index.md)\
+[K8sVmStorageMigrationConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/K8sVmStorageMigrationConfigInput/index.md)\
+[K8sVmVolumeToStorageClassInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/K8sVmVolumeToStorageClassInput/index.md)\
 [KdcConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/KdcConfigInput/index.md)\
 [KeyGenerationParamsInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/KeyGenerationParamsInput/index.md)\
 [KmsConnectionValidationInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/KmsConnectionValidationInput/index.md)\
@@ -1506,7 +1510,6 @@
 [ListAwsOrgChildrenInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListAwsOrgChildrenInput/index.md)\
 [ListCaseAttachmentsReq](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListCaseAttachmentsReq/index.md)\
 [ListCertificateUsagesForCloudAccountInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListCertificateUsagesForCloudAccountInput/index.md)\
-[ListCidrsForComputeSettingInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListCidrsForComputeSettingInput/index.md)\
 [ListCloudDirectSiteSettingsReq](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListCloudDirectSiteSettingsReq/index.md)\
 [ListCloudNativeApplicationsSortParam](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListCloudNativeApplicationsSortParam/index.md)\
 [ListEntityInsightsFilterInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ListEntityInsightsFilterInput/index.md)\
@@ -1786,9 +1789,20 @@
 [ObjectTagsFilterInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ObjectTagsFilterInput/index.md)\
 [ObjectTypeSummariesFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ObjectTypeSummariesFilter/index.md)\
 [OciEsConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OciEsConfigInput/index.md)\
+[OktaApplicationSchemaFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaApplicationSchemaFilter/index.md)\
+[OktaApplicationSchemaFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaApplicationSchemaFilterType/index.md)\
+[OktaApplicationSchemaParentTypeFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaApplicationSchemaParentTypeFilter/index.md)\
 [OktaAuthenticatorFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaAuthenticatorFilter/index.md)\
 [OktaAuthenticatorFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaAuthenticatorFilterType/index.md)\
 [OktaAuthenticatorIdFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaAuthenticatorIdFilter/index.md)\
+[OktaBehaviorDetectionFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaBehaviorDetectionFilter/index.md)\
+[OktaBehaviorDetectionFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaBehaviorDetectionFilterType/index.md)\
+[OktaBehaviorDetectionIdFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaBehaviorDetectionIdFilter/index.md)\
+[OktaConfigurationRulesInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaConfigurationRulesInput/index.md)\
+[OktaConfigurationSettingsInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaConfigurationSettingsInput/index.md)\
+[OktaDeviceAssurancePolicyFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaDeviceAssurancePolicyFilter/index.md)\
+[OktaDeviceAssurancePolicyFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaDeviceAssurancePolicyFilterType/index.md)\
+[OktaDeviceAssurancePolicyIdFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaDeviceAssurancePolicyIdFilter/index.md)\
 [OktaIdentityProviderAuthenticatorIdFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaIdentityProviderAuthenticatorIdFilter/index.md)\
 [OktaIdentityProviderFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaIdentityProviderFilter/index.md)\
 [OktaIdentityProviderFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaIdentityProviderFilterType/index.md)\
@@ -1798,6 +1812,8 @@
 [OktaIdpRoutingRuleIdentityProviderIdFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaIdpRoutingRuleIdentityProviderIdFilter/index.md)\
 [OktaIntegrationConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaIntegrationConfigInput/index.md)\
 [OktaSearchFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaSearchFilter/index.md)\
+[OktaUserSchemaFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaUserSchemaFilter/index.md)\
+[OktaUserSchemaFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OktaUserSchemaFilterType/index.md)\
 [OldRestorePathPairInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OldRestorePathPairInput/index.md)\
 [OnedriveSearchFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OnedriveSearchFilter/index.md)\
 [OnedriveSearchKeywordFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/OnedriveSearchKeywordFilter/index.md)\
@@ -1926,6 +1942,7 @@
 [ProviderDescription](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProviderDescription/index.md)\
 [ProviderName](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProviderName/index.md)\
 [ProvisionCloudDirectCloudVmInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProvisionCloudDirectCloudVmInput/index.md)\
+[ProvisionCloudDirectContainerInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProvisionCloudDirectContainerInput/index.md)\
 [ProxmoxEnvironmentUpdateConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProxmoxEnvironmentUpdateConfigInput/index.md)\
 [ProxmoxVmExportSnapshotJobConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProxmoxVmExportSnapshotJobConfigInput/index.md)\
 [ProxyConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/ProxyConfigInput/index.md)\
@@ -2017,6 +2034,7 @@
 [RecoverySpecsInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RecoverySpecsInput/index.md)\
 [RecoveryTagClause](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RecoveryTagClause/index.md)\
 [RecoveryTargetFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RecoveryTargetFilter/index.md)\
+[RefOneof](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RefOneof/index.md)\
 [RefreshCloudNativeApplicationInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RefreshCloudNativeApplicationInput/index.md)\
 [RefreshDb2DatabaseInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RefreshDb2DatabaseInput/index.md)\
 [RefreshDevOpsOrganizationsInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/RefreshDevOpsOrganizationsInput/index.md)\
@@ -2308,6 +2326,7 @@
 [SplunkIntegrationConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/SplunkIntegrationConfigInput/index.md)\
 [SsoRecoveryOptionInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/SsoRecoveryOptionInput/index.md)\
 [SsoSigningCertConfigInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/SsoSigningCertConfigInput/index.md)\
+[StartActiveDirectorySnapshotComparisonInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/StartActiveDirectorySnapshotComparisonInput/index.md)\
 [StartAwsExocomputeDisableJobInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/StartAwsExocomputeDisableJobInput/index.md)\
 [StartAwsNativeAccountDisableJobInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/StartAwsNativeAccountDisableJobInput/index.md)\
 [StartAwsNativeEc2InstanceSnapshotsJobInput](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/inputs/StartAwsNativeEc2InstanceSnapshotsJobInput/index.md)\

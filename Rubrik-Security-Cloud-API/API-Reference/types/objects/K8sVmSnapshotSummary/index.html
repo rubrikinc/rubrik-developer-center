@@ -944,6 +944,16 @@
 <td>The base snapshot summary for Kubernetes virtual machine snapshot.</td>
 </tr>
 <tr>
+<td>isVmArchived</td>
+<td>Boolean</td>
+<td>Whether the Kubernetes virtual machine the snapshot belongs to has been deleted.</td>
+</tr>
+<tr>
+<td>k8SClusterUuid</td>
+<td>String</td>
+<td>UUID of the Kubernetes cluster of the virtual machine the snapshot belongs to.</td>
+</tr>
+<tr>
 <td>metadata</td>
 <td>String!</td>
 <td>Required. Supported in v9.3+ Metadata of the Kubernetes Virtual Machine Snapshot, which includes volume information and virtual machine disk names.</td>
@@ -952,6 +962,16 @@
 <td>name</td>
 <td>String!</td>
 <td>Required. Supported in v9.3+ Name of the Kubernetes Virtual Machine.</td>
+</tr>
+<tr>
+<td>vmId</td>
+<td>String</td>
+<td>Managed ID of the Kubernetes virtual machine the snapshot belongs to.</td>
+</tr>
+<tr>
+<td>vmNamespaceName</td>
+<td>String</td>
+<td>Name of the Kubernetes namespace of the virtual machine the snapshot belongs to.</td>
 </tr>
 </tbody>
 </table>

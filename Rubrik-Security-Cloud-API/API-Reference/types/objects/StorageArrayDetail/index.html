@@ -949,6 +949,11 @@
 <td>Supported in v5.0+ A digital certificate, or concatenated chain of digital certificates, that permits verification of the public key certificate of the storage array. Each certificate must be an X.509 certificate in Base64 encoded DER format and must start with -----BEGIN CERTIFICATE----- and end with -----END CERTIFICATE-----.</td>
 </tr>
 <tr>
+<td>certificateRequiredDeadline</td>
+<td><a href="../../scalars/DateTime/">DateTime</a></td>
+<td>Supported in v9.7 When operations on a storage array without a trusted certificate will start to fail unless an administrator re-onboards it or supplies its certificate. Absent unless Rubrik has flagged the storage array.</td>
+</tr>
+<tr>
 <td>connectionStatus</td>
 <td><a href="../RefreshableObjectConnectionStatus/">RefreshableObjectConnectionStatus</a></td>
 <td>Supported in v5.0+ Connection status of a Storage Array.</td>

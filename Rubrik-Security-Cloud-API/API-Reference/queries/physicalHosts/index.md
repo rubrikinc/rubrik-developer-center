@@ -64,6 +64,7 @@ query PhysicalHosts($hostRoot: HostRoot!) {
       rbsVersion
       replicatedObjectCount
       resourceInfo
+      serialNumber
       slaAssignment
       slaPauseStatus
       vfdState

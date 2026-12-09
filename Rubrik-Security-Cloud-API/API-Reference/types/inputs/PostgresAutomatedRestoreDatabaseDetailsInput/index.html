@@ -930,7 +930,12 @@
 <tr>
 <td>databasePrefixName</td>
 <td>String</td>
-<td>Prefix prepended to every restored database name, for example 'restored_'. When unset, databases are restored in place over their existing counterparts.</td>
+<td>Prefix prepended to every restored database name, for example 'restored_'.</td>
+</tr>
+<tr>
+<td>shouldAllowInPlaceOverwrite</td>
+<td>Boolean</td>
+<td>Specifies whether each database is restored in place, overwriting the existing database of the same name. The database is created first if it does not exist.</td>
 </tr>
 </tbody>
 </table>

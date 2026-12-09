@@ -4,9 +4,9 @@ This document lists all deprecated fields, queries, mutations, and enum values i
 
 ## Deprecated Fields
 
-*Extracted from schema: 20261116.graphql*
+*Extracted from schema: 20261130.graphql*
 
-**Total deprecated items: 367**
+**Total deprecated items: 370**
 
 ### Deprecated Query Fields
 
@@ -22,8 +22,10 @@ This document lists all deprecated fields, queries, mutations, and enum values i
 - **`allUsersOnAccountConnection`**: Use usersInCurrentAndDescendantOrganization instead.
 - **`allVmRecoveryJobsInfo`**: Deprecated: API is not supported anymore. Use allWorkloadsRecoveryInfo instead.
 - **`allWebhooks`**: Use allWebhooksV2 instead.
+- **`awsValidatePermissions`**: Use validatePermissions instead.
 - **`azureExocomputeNetworkSetupTemplate`**: Azure networking resources creation for Exocompute using ARM template will not be supported.
 - **`failoverClusterTopLevelDescendants`**: No more users of failoverClusterTopLevelDescendants.
+- **`getCloudAccountsMissingPermissions`**: Use validatePermissions instead.
 - **`getKorgTaskchainStatus`**: Use `taskchain` field instead.
 - **`getPermissions`**: Use allEffectiveRbacPermissions instead.
 
@@ -47,7 +49,6 @@ This document lists all deprecated fields, queries, mutations, and enum values i
 - **`gcpCloudAccountAddManualAuthProject`**: Use addGcpCloudAccountManualAuthProject instead.
 - **`gcpCloudAccountAddProjects`**: Use addGcpCloudAccountProjectsAsync instead.
 - **`gcpCloudAccountUpgradeProjects`**: Use updateGcpCloudAccountProjectsAsync instead.
-- **`listCidrsForComputeSetting`**: This endpoint is no longer maintained and will be removed.
 - **`recoverCloudDirectPath`**: Not in use. Use recoverCloudDirectMultiPaths instead.
 - **`restoreO365Mailbox`**: Use restoreO365MailboxV2 instead.
 - **`seedInitialPolicies`**: Use seedEnabledPolicies instead.
@@ -345,6 +346,10 @@ This document lists all deprecated fields, queries, mutations, and enum values i
 
 - **`attributesSummary`**: No longer populated or consumed by any caller.
 
+#### GcpCloudAccountProject
+
+- **`roleId`**: Use GcpCloudAccountFeatureDetail.RoleId instead.
+
 #### GcpCloudSqlInstance
 
 - **`gcpNativeProjectDetails`**: Deprecated, use gcpProjectDetails instead.
@@ -362,6 +367,10 @@ This document lists all deprecated fields, queries, mutations, and enum values i
 
 - **`gcpNativeProject`**: Deprecated, use `gcpProject` instead.
 - **`gcpNativeProjectDetails`**: Deprecated, use gcpProjectDetails instead.
+
+#### GcpProject
+
+- **`roleId`**: Use GcpCloudAccountFeatureDetail.RoleId instead.
 
 #### GetExotaskImageBundleReply
 

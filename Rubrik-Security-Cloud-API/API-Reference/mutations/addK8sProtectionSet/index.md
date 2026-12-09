@@ -20,6 +20,7 @@ mutation AddK8sProtectionSet($input: AddK8sProtectionSetInput!) {
     definition
     hookConfigs
     id
+    isArchived
     kubernetesClusterUuid
     kubernetesNamespace
     name
@@ -52,9 +53,9 @@ mutation AddK8sProtectionSet($input: AddK8sProtectionSetInput!) {
         "example-string"
       ],
       "id": "example-string",
+      "isArchived": true,
       "kubernetesClusterUuid": "example-string",
       "kubernetesNamespace": "example-string",
-      "name": "example-string",
       "customResourceDependencies": [
         {
           "group": "example-string",

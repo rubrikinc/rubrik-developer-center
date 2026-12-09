@@ -52,6 +52,7 @@ query PhysicalHost($fid: UUID!) {
     rbsVersion
     replicatedObjectCount
     resourceInfo
+    serialNumber
     slaAssignment
     slaPauseStatus
     vfdState

@@ -949,6 +949,11 @@
 <td>Unique object ID of the identity provider (UUID).</td>
 </tr>
 <tr>
+<td>identityProviderSchema</td>
+<td><a href="../OktaApplicationSchema/">OktaApplicationSchema</a></td>
+<td>The identity provider's user profile schema in the snapshot. Null when the snapshot holds no schema for the identity provider. Only the identity providers list fills it.</td>
+</tr>
+<tr>
 <td>matchAttribute</td>
 <td>String!</td>
 <td>Subject match descriptor: <code>subject.matchAttribute</code> when set (only for matchType=CUSTOM_ATTRIBUTE), else a humanized <code>subject.matchType</code> (e.g. "Username", "Email"). Empty when the IdP carries no subject mapping.</td>

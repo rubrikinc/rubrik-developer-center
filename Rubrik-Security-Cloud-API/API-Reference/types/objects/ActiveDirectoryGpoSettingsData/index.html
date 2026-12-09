@@ -941,7 +941,7 @@
 <tr>
 <td>data</td>
 <td>String!</td>
-<td>Required. Supported in v9.4+ GPO settings data in html or xml format.</td>
+<td>Required. Supported in v9.4+ v9.4-v9.6: GPO settings data in html or xml format. v9.7: GPO settings data in html or xml format. This may be a partial chunk of the full settings data, starting at the offset.</td>
 </tr>
 <tr>
 <td>domainSid</td>
@@ -952,6 +952,16 @@
 <td>gpoId</td>
 <td>String!</td>
 <td>Required. Supported in v9.4+ ID of the GPO for which settings needs to be retrieved.</td>
+</tr>
+<tr>
+<td>hasMore</td>
+<td>Boolean</td>
+<td>Specifies whether more GPO settings data is available after the returned chunk. When true, request the next chunk with offset set to the sum of the returned offset and the length of the returned data.</td>
+</tr>
+<tr>
+<td>offset</td>
+<td>Int</td>
+<td>Character offset within the full GPO settings data at which the returned data starts.</td>
 </tr>
 <tr>
 <td>snapshotId</td>

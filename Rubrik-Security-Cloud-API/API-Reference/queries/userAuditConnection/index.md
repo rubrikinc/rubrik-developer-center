@@ -36,6 +36,7 @@ query {
       orgName
       severity
       status
+      templateName
       time
       userName
       userNote

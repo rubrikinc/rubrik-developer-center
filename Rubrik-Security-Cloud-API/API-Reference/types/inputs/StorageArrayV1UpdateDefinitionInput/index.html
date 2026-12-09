@@ -948,6 +948,11 @@
 <td>Supported in v9.6+ The ID corresponding to the imported certificate.</td>
 </tr>
 <tr>
+<td>certificateSource</td>
+<td><a href="../../enums/StorageArrayCertificateSource/">StorageArrayCertificateSource</a></td>
+<td>Where the certificate to trust comes from. Supplied means an administrator provided the certificate in caCerts or certificateId, and is the default when either is given. TrustOnFirstUse re-onboards the storage array by trusting the certificate it presents now, and takes neither caCerts nor certificateId. When the request has none of caCerts, certificateId and TrustOnFirstUse, the trusted certificate is kept.</td>
+</tr>
+<tr>
 <td>hostname</td>
 <td>String!</td>
 <td>Required. Supported in v9.6+ Resolvable hostname or IPv4 address of the storage array.</td>

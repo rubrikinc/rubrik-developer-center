@@ -1,6 +1,6 @@
 # updateWebhookStatus
 
-Enables or disables a webhook; AUTO_DISABLED is set only by the system and is rejected. Failures, including a provider type not available to the account, come back in errorInfo.
+Enables or disables a webhook; AUTO_DISABLED is set only by the system and is rejected. Failures, including a provider type not available to the account, come back in errorInfo. A disabled webhook keeps delivering messages for one minute after it is disabled, so a webhook disabled because its endpoint is wrong or compromised still receives up to one minute of data; delete the webhook to stop delivery immediately. Disabling an already disabled webhook keeps the original one-minute deadline.
 
 ## Arguments
 

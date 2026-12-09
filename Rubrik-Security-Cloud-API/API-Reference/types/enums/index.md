@@ -1,6 +1,6 @@
 # Enums
 
-1423 types.
+1451 types.
 
 [AKSClusterAccessType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/AKSClusterAccessType/index.md)\
 [AKSNodeCountBucket](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/AKSNodeCountBucket/index.md)\
@@ -14,9 +14,12 @@
 [AceFlags](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/AceFlags/index.md)\
 [AceQualifier](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/AceQualifier/index.md)\
 [ActionType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActionType/index.md)\
+[ActiveDirectoryDiffObjectSearchField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectoryDiffObjectSearchField/index.md)\
+[ActiveDirectoryDriftChangeType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectoryDriftChangeType/index.md)\
 [ActiveDirectoryObjectMovedOption](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectoryObjectMovedOption/index.md)\
 [ActiveDirectoryObjectNameConflictOption](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectoryObjectNameConflictOption/index.md)\
 [ActiveDirectoryObjectType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectoryObjectType/index.md)\
+[ActiveDirectorySnapshotComparisonPhase](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectorySnapshotComparisonPhase/index.md)\
 [ActiveDirectoryUserPasswordRecoveryOption](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActiveDirectoryUserPasswordRecoveryOption/index.md)\
 [ActivityAccessType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActivityAccessType/index.md)\
 [ActivityAuditorServiceSortField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ActivityAuditorServiceSortField/index.md)\
@@ -736,6 +739,7 @@
 [IntuneDeviceManagementPolicyType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/IntuneDeviceManagementPolicyType/index.md)\
 [IntuneDeviceManagementSecretSettingType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/IntuneDeviceManagementSecretSettingType/index.md)\
 [IntuneDevicePlatformType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/IntuneDevicePlatformType/index.md)\
+[IntuneObjectType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/IntuneObjectType/index.md)\
 [IntunePolicyAssignmentType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/IntunePolicyAssignmentType/index.md)\
 [IntuneSettingItemKeyType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/IntuneSettingItemKeyType/index.md)\
 [InventoryCard](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/InventoryCard/index.md)\
@@ -759,7 +763,13 @@
 [K8sClusterStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sClusterStatus/index.md)\
 [K8sClusterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sClusterType/index.md)\
 [K8sContentType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sContentType/index.md)\
+[K8sPostgresDeploymentModel](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sPostgresDeploymentModel/index.md)\
+[K8sPostgresSnapshotType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sPostgresSnapshotType/index.md)\
 [K8sVirtualMachineDiskSortBy](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sVirtualMachineDiskSortBy/index.md)\
+[K8sVmStorageMigrationAccessMode](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sVmStorageMigrationAccessMode/index.md)\
+[K8sVmStorageMigrationVolumeMode](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sVmStorageMigrationVolumeMode/index.md)\
+[K8sVmVolumeToStorageClassAccessMode](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sVmVolumeToStorageClassAccessMode/index.md)\
+[K8sVmVolumeToStorageClassVolumeMode](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/K8sVmVolumeToStorageClassVolumeMode/index.md)\
 [KerberosEnforceType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/KerberosEnforceType/index.md)\
 [KerberosProtocolType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/KerberosProtocolType/index.md)\
 [KeyType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/KeyType/index.md)\
@@ -949,18 +959,34 @@
 [ObjectTypeAccessSummaryGroupBy](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ObjectTypeAccessSummaryGroupBy/index.md)\
 [ObjectTypeAccessSummarySortBy](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ObjectTypeAccessSummarySortBy/index.md)\
 [ObjectTypeEnum](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/ObjectTypeEnum/index.md)\
+[OktaApplicationSchemaSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaApplicationSchemaSortByField/index.md)\
 [OktaAuthenticatorIdFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaAuthenticatorIdFilterType/index.md)\
 [OktaAuthenticatorMethodType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaAuthenticatorMethodType/index.md)\
 [OktaAuthenticatorSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaAuthenticatorSortByField/index.md)\
 [OktaAuthenticatorStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaAuthenticatorStatus/index.md)\
 [OktaAuthenticatorType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaAuthenticatorType/index.md)\
+[OktaBehaviorDetectionIdFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaBehaviorDetectionIdFilterType/index.md)\
+[OktaBehaviorDetectionLocationGranularity](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaBehaviorDetectionLocationGranularity/index.md)\
+[OktaBehaviorDetectionSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaBehaviorDetectionSortByField/index.md)\
+[OktaBehaviorDetectionStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaBehaviorDetectionStatus/index.md)\
+[OktaBehaviorDetectionType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaBehaviorDetectionType/index.md)\
+[OktaDeviceAssurancePolicyConditionListSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaDeviceAssurancePolicyConditionListSortByField/index.md)\
+[OktaDeviceAssurancePolicyPolicyRuleIdFilterType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaDeviceAssurancePolicyPolicyRuleIdFilterType/index.md)\
+[OktaDeviceAssurancePolicySortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaDeviceAssurancePolicySortByField/index.md)\
+[OktaGeneralSecuritySettingType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaGeneralSecuritySettingType/index.md)\
 [OktaIdentityProviderSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaIdentityProviderSortByField/index.md)\
 [OktaIdpProvisioningAction](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaIdpProvisioningAction/index.md)\
 [OktaIdpRoutingRuleSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaIdpRoutingRuleSortByField/index.md)\
 [OktaIdpRoutingRuleStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaIdpRoutingRuleStatus/index.md)\
 [OktaIdpStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaIdpStatus/index.md)\
 [OktaIdpType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaIdpType/index.md)\
+[OktaObjectType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaObjectType/index.md)\
 [OktaProfileMappingStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaProfileMappingStatus/index.md)\
+[OktaSchemaAttributeProfileSourceConfiguration](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaSchemaAttributeProfileSourceConfiguration/index.md)\
+[OktaSchemaAttributeSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaSchemaAttributeSortByField/index.md)\
+[OktaSchemaAttributeType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaSchemaAttributeType/index.md)\
+[OktaThreatInsightAction](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaThreatInsightAction/index.md)\
+[OktaUserSchemaSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OktaUserSchemaSortByField/index.md)\
 [OlvmBackupScriptFailureHandling](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OlvmBackupScriptFailureHandling/index.md)\
 [OlvmSnapshotConsistencyMandate](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OlvmSnapshotConsistencyMandate/index.md)\
 [OlvmVirtualMachinePowerStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/OlvmVirtualMachinePowerStatus/index.md)\
@@ -1240,6 +1266,7 @@
 [SnappableType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnappableType/index.md)\
 [SnapshotCloudState](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnapshotCloudState/index.md)\
 [SnapshotCloudStorageTier](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnapshotCloudStorageTier/index.md)\
+[SnapshotComparisonJobStatusFilter](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnapshotComparisonJobStatusFilter/index.md)\
 [SnapshotConsistencyLevel](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnapshotConsistencyLevel/index.md)\
 [SnapshotCustomization](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnapshotCustomization/index.md)\
 [SnapshotFileDownloadSnappableType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SnapshotFileDownloadSnappableType/index.md)\
@@ -1273,6 +1300,7 @@
 [StorageAccountContainersSortByField](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/StorageAccountContainersSortByField/index.md)\
 [StorageAccountSku](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/StorageAccountSku/index.md)\
 [StorageAccountTier](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/StorageAccountTier/index.md)\
+[StorageArrayCertificateSource](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/StorageArrayCertificateSource/index.md)\
 [StorageArrayType](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/StorageArrayType/index.md)\
 [StorageLocationPurpose](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/StorageLocationPurpose/index.md)\
 [SuccessStatus](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/enums/SuccessStatus/index.md)\

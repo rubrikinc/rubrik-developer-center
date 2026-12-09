@@ -1266,6 +1266,11 @@
 <td>Security posture metadata.</td>
 </tr>
 <tr>
+<td>serialNumber</td>
+<td>String</td>
+<td>Hardware serial number reported by the Rubrik Backup Service from system firmware. Null when the serial cannot be read or is a firmware placeholder. Not unique: virtual machines and partitions of one physical machine can share a serial. Not verified by Rubrik.</td>
+</tr>
+<tr>
 <td>slaAssignment</td>
 <td><a href="../../enums/SlaAssignmentTypeEnum/">SlaAssignmentTypeEnum</a>!</td>
 <td>SLA Domain assignment type for this object.</td>

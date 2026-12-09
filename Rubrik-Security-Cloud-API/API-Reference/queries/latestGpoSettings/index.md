@@ -41,6 +41,8 @@ query LatestGpoSettings($input: GetLatestGpoSettingsReq!) {
         "data": "example-string",
         "domainSid": "example-string",
         "gpoId": "example-string",
+        "hasMore": true,
+        "offset": 0,
         "snapshotId": "example-string"
       }
     }

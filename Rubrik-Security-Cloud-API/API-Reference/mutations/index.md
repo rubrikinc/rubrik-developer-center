@@ -625,7 +625,6 @@
 ## L
 
 [linuxRbsBulkInstall](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/linuxRbsBulkInstall/index.md)\
-[listCidrsForComputeSetting](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/listCidrsForComputeSetting/index.md)\
 [lockCyberRecovery](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/lockCyberRecovery/index.md)\
 [lockUsersByAdmin](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/lockUsersByAdmin/index.md)\
 [logoutFromRubrikSupportPortal](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/logoutFromRubrikSupportPortal/index.md)
@@ -691,6 +690,7 @@
 [promoteHostPostForestRestore](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/promoteHostPostForestRestore/index.md)\
 [promoteReaderTarget](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/promoteReaderTarget/index.md)\
 [provisionCloudDirectCloudVm](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/provisionCloudDirectCloudVm/index.md)\
+[provisionCloudDirectContainer](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/provisionCloudDirectContainer/index.md)\
 [putSmbConfiguration](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/putSmbConfiguration/index.md)
 
 ## Q
@@ -862,6 +862,7 @@
 [setupCdmTotp](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/setupCdmTotp/index.md)\
 [setupCloudNativeSqlServerBackup](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/setupCloudNativeSqlServerBackup/index.md)\
 [setupDisk](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/setupDisk/index.md)\
+[startActiveDirectorySnapshotComparison](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/startActiveDirectorySnapshotComparison/index.md)\
 [startAwsExocomputeDisableJob](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/startAwsExocomputeDisableJob/index.md)\
 [startAwsNativeAccountDisableJob](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/startAwsNativeAccountDisableJob/index.md)\
 [startAwsNativeEc2InstanceSnapshotsJob](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/mutations/startAwsNativeEc2InstanceSnapshotsJob/index.md)\

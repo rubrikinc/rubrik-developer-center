@@ -16,6 +16,8 @@ The basic entity Information.
 - [InformixInstance.entityInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/InformixInstance/index.md)
 - [IrisdbDatabase.entityInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/IrisdbDatabase/index.md)
 - [IrisdbInstance.entityInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/IrisdbInstance/index.md)
+- [K8sPostgresDatabase.entityInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/K8sPostgresDatabase/index.md)
+- [K8sPostgresDbCluster.entityInfo](https://developer.rubrik.com/Rubrik-Security-Cloud-API/API-Reference/types/objects/K8sPostgresDbCluster/index.md)
 - KosmosDiscoverableEntityType.entityInfo
 - KosmosHierarchyObjectType.entityInfo
 - KosmosLeafHierarchyObjectType.entityInfo
